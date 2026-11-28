@@ -3,137 +3,125 @@
 Curated by the analyst. It's rewritten during each weekly review, so keep it
 short and evidence-backed.
 
-_(Week 3 review, 2026-11-21. Since last review: one trade closed (UNH, small loss),
-one opened (PANW, playbook A, currently underwater), ORCL short still open and now the
-account's standout winner. Still early -- 4 closed/graded trades total -- but enough
-repetition on playbook A specifically to upgrade a pattern to doctrine.)_
+_(Week 4 review, 2026-11-28. Since last review: one trade closed (ORCL short, the
+account's best trade to date, final +6.77% realized), PANW held the whole week and fully
+round-tripped from -8% back to +0.75%. Otherwise six-plus consecutive no-trade runs
+through a volatile week -- NVDA CEO reinstatement, a broad relief rally, a tariff scare,
+and a PANW litigation headline, none of which triggered a qualifying setup.)_
 
-- **Playbook A (PEAD) has now failed to hold 2-for-2 on actual trades, and failed to hold
-  on 2 more names passed on from the sidelines (CSCO, NVDA) -- the real failure mode is
-  "beat quality is necessary but not sufficient."** ABNB (genuine beat, gap filled after 4
-  weak sessions) and PANW (double beat, analyst target hikes, gap faded within 2 sessions
-  as the broader tape rolled into a correction) both had clean, quality-confirmed prints
-  with no company-specific bad news -- both still lost money because the *broader market*
-  was already fragile/extended when the trade was entered. Before sizing a PEAD, check
-  whether the index is already below its 50d or mid-correction, not just whether the
-  individual beat looks clean -- a great print can still get swamped by macro risk-off
-  within days.
-- **ORCL short is the account's standout trade and the discipline that built it is worth
-  repeating exactly: wait for a failed rally (not a flush) to enter, then refuse to add
-  size ahead of a binary event even when fresh fundamental catalysts keep arriving.**
-  Entered 2026-11-13 on a stalled bounce below the 50d plus a genuine, deteriorating debt/
-  capex story. Passed on adding size four separate times (two reinforcing catalysts the
-  day before NVDA earnings, two more after) purely because a binary event sat in the path
-  -- a good fundamental case is not a reason for bad entry timing. Mechanically trailed the
-  stop down every session as it extended (130.8 -> 123.5 -> 121 -> 118.5 -> 113.5 -> 110.6)
-  without ever loosening it. Result: +17.6% unrealized as of 2026-11-20, ten+ straight
-  sessions with zero bounce. This is the one trade so far with real, attributable edge
-  (see cash/alpha note below) -- keep the exact process: patient entry, no FOMO adds into
-  binary events, mechanical stop-trailing only in the favorable direction.
+- **Playbook A (PEAD) has failed to hold on both trades executed so far (ABNB -4.4%
+  closed, PANW -5.4% to -8% at its worst), though PANW has since fully recovered to
+  +0.75% -- too early to grade PANW, but the standing doctrine holds regardless of its
+  eventual outcome: check whether the broader market is already extended/fragile before
+  sizing a PEAD, not just whether the individual beat looks clean.**
+- **ORCL short is closed: final realized gain +6.77% (short ~122.75 on 11-13, covered
+  ~114.44 on 11-23, 7 trading days held) -- the account's one clear, attributable edge
+  trade to date.** Process was excellent throughout: patient failed-rally entry, refused
+  to add size four separate times purely because a binary event (NVDA earnings, then CEO
+  saga) sat in the path, mechanically trailed the stop down every session without ever
+  loosening it. A weekend gap-through (NVDA's CEO reinstatement sparked a broad AI-complex
+  rally; ORCL gapped from a 101.19 close straight to 116.44) meant the realized gain
+  captured only about 40% of the peak +17-18% unrealized logged days earlier -- the
+  realized number is what the trailing stop implied *could* happen to it, not what it
+  promised.
+- **A gapped-through stop is a risk-control exit, not a verdict that the thesis was
+  wrong -- treat the two as separate questions.** ORCL's broader debt/credit case kept
+  getting independently stronger for days *after* covering (fresh 52-week low, record
+  ~356bps CDS, ~9% bond yields), but re-entry still needed its own fresh trigger (a
+  genuine failed rally), not an automatic re-short just because the macro case kept
+  validating. Correctly declined to chase the continued decline across five separate
+  checks (11-24 through 11-27) while waiting for that trigger to actually form.
 - **Second closed trade: UNH, 11 days held, -1.5%.** Bought 2026-11-06 ~395.63 on a
   fundamentals-plus-defensive-rotation thesis; closed 2026-11-17 ~389.59 on a Senate
-  breakup-talk headline that broke the trailing stop. Fundamentals (Q3 beat/raise, improving
-  MCR) never broke -- a clean stop-exit on exogenous political risk, not a thesis failure,
-  same pattern as the ABNB loss (correct process, bad outcome).
-- **Acting on an intraday stop breach (not waiting for a close) is now validated and should
-  graduate to doctrine: UNH was ~5% through its stop intraday on a fresh, sector-corroborated
-  catalyst (CVS also down hard same day) -- exited same morning.** The very next session, an
-  independent CMS Medicare Advantage audit/clawback proposal (up to $90B industry-wide) sent
-  UNH down another -11.5%, confirming the early exit. Rule: a same-day intraday breach of
-  several percent on a catalyst that's hitting the whole peer group (not just the one name)
-  is actionable without waiting for the close; a breach on thin, single-name, ambiguous news
-  still warrants waiting for confirmation.
-- **A political/regulatory headline on the same underlying story can sit priced-in for weeks
-  and then suddenly become the dominant driver with no new substantive development --
-  re-weigh magnitude and breadth (is the whole peer group moving, not just one name) every
-  time it resurfaces, not just whether the content is new.** The identical Warren
-  healthcare-breakup story first hit UNH 2026-11-02 for -1.7% (correctly read as noise) and
-  then drove a -5.2% gap on 2026-11-17 with no new facts, just louder repetition plus a
-  sector read-through.
-- **Once one thesis-threatening headline fires, don't assume the risk is a single, priced-in
-  event -- check whether it's attracting follow-on scrutiny before even considering
-  re-entry.** UNH's political headline (11-17) was compounded within 24 hours by an
-  independent regulatory one (CMS audit, 11-18, UNH -11.5% again). Both stories were still
-  live as of 2026-11-20 -- not a re-entry candidate on one green bounce day.
-- **A stock's own confirmed, company-specific catalyst and a sector-sympathy pop on someone
-  else's catalyst look identical on a price chart but are not the same signal.** PANW's
-  2026-11-19 entry was its own double beat-and-raise with same-day analyst target hikes.
-  CRWD/AMD/AVGO popped the same week on someone else's news (PANW's print, a Meta deal, an
-  Anthropic financing deal) without their own fresh numbers -- passed on all three. Before
-  trading a mover, check whether the news driving it is *about this company*.
-- **A real, confirmed catalyst doesn't override "don't chase."** AMD's genuine Google Cloud
-  EPYC win had already produced a ~26% two-day run (RSI back to 47) before action was
-  possible -- passed. A catalyst explains why a stock moved, not that the entry price is
-  still good.
-- **A scandal/governance headline on a name you don't own is not an automatic short, and even
-  after it resolves, a settled story still isn't a short until price action confirms it.**
-  NVDA's CEO-resignation saga gave two independent disqualifiers at two different times
-  (unresolved binary, then an accelerating flush instead of a failed rally) -- correctly
-  passed both times and never traded the name.
-- **A broad rally can fully reverse within the same session, not just fade over following
-  days.** 2026-11-19: an AM AI-sentiment bounce (SPY/QQQ/SMH all solidly green) fully
-  round-tripped to Dow -1000/VIX ~28 by the PM check, triggered by one disputed,
-  company-denied short-seller report on AMD cascading through the crowded AI/semis factor.
-  Never treat an AM regime read as settled by the next check a few hours later on a volatile
-  day -- re-check, don't assume.
+  breakup-talk headline that broke the trailing stop. Fundamentals (Q3 beat/raise,
+  improving MCR) never broke -- a clean stop-exit on exogenous political risk, not a
+  thesis failure.
+- **Acting on an intraday stop breach (not waiting for a close) is standing doctrine:**
+  a same-day intraday breach of several percent on a catalyst hitting the whole peer
+  group (not just the one name) is actionable without waiting for the close; a breach on
+  thin, single-name, ambiguous news still warrants waiting for confirmation. Validated on
+  UNH (exited ~5% through the stop same morning CVS also broke; UNH fell another -11.5%
+  the very next session on an independent CMS audit proposal).
+- **A political/regulatory/litigation headline can sit dormant for weeks and then
+  suddenly become the dominant driver with no new substantive development -- re-weigh
+  magnitude and breadth (is the whole peer group moving, not just one name) every time it
+  resurfaces.** UNH's Warren healthcare-breakup story did exactly this (-1.7% noise on
+  first mention 11-02, then a -5.2% gap on 11-17 on pure repetition). PANW's McGill
+  lawsuit (filed 11-25, alleging management pressured resellers to book unapproved
+  revenue) is the live test of the same pattern -- so far, three sessions in, it has
+  **not** compounded the way UNH's did: no new plaintiffs, no SEC action, no analyst
+  downgrade, and the stock fully round-tripped back above entry by 11-27's close. Keep
+  checking for follow-on scrutiny before assuming either outcome.
+- **A stock's own confirmed, company-specific catalyst and a sector-sympathy pop on
+  someone else's catalyst look identical on a chart but are not the same signal.** Reused
+  repeatedly and correctly this month (PANW's own beat vs. CRWD/AMD/AVGO's sympathy pops;
+  VRTX's FDA-specific drop vs. market-wide moves; GOOGL's broad-rally beta with no
+  company driver, dropped from watch after two blank checks).
+- **A real, confirmed catalyst doesn't override "don't chase."** Reused constantly this
+  month: AMD's Google Cloud win (already +26% before action was possible), and most
+  recently the entire NVDA/AMD/semis complex on its reinstatement-rally day (+5-35%
+  intraday) and the healthcare/biotech rotation day (Insmed deal, Cogent approval) --
+  both real catalysts, both already-moved prices, both correctly passed.
+- **NVDA's CEO-resignation saga resolved this week (Huang reinstated 2026-11-23 after an
+  independent board/government review concluded he'd been the target of a foreign
+  intelligence effort), validating two separate disciplines at once: never trading an
+  unresolved scandal/governance headline in either direction, and not chasing the
+  resolution rally itself.** The general rule -- a scandal/governance headline is not an
+  automatic short (or, on the long side, a lawsuit headline is not an automatic thesis
+  break) until price action and follow-on scrutiny confirm it -- is now live again on
+  PANW's McGill suit; keep applying it the same careful way.
+- **A broad rally can fully reverse within the same session, not just fade over
+  following days (2026-11-19 example still the clearest case).** Never treat an AM regime
+  read as settled by the next check a few hours later on a volatile day -- re-derive,
+  don't assume. Holiday/thin-volume sessions are a related but distinct trap: a thin-volume
+  move (AAPL's 11-27 new high on ~4M vs. 35-60M normal volume) isn't nothing, but it isn't
+  confirmed either -- wait for a normal-volume session before trusting it.
 - **Breadth and credit are two independent checks, not a package deal, and both need
-  re-deriving from scratch every run.** The correction that unfolded 2026-11-13 through
-  2026-11-20 (S&P now officially -10% off its peak, a confirmed technical correction) saw
-  breadth broaden (DIA/IWM joining QQQ's weakness, defensives still diverging positively)
-  while credit (HYG) stayed only mildly negative throughout -- read correctly as a
-  factor-specific-but-broadening correction, not a credit-driven systemic break. Don't let a
-  scary index-level headline substitute for checking HYG/LQD directly.
-- **GLD and TLT diverging (gold selling off while yields fall, when they normally move
-  together) is a tell for indiscriminate de-grossing/liquidity-driven selling across crowded
-  trades, not a classic risk-on/risk-off signal.** Seen repeatedly and deepening through the
-  week (GLD -3.6%, TLT +1.5%, SLV -6.1% on 11-20) -- track as a systemic-stress indicator,
-  not yet actionable on its own.
-- **Don't credit cash with alpha -- isolate exactly which trades explain the account's return
-  each review, separate from "beat SPY."** Account is roughly flat (-0.01%) since inception
-  over 13 trading days while SPY is -10.04% over the same stretch -- that gap is overwhelmingly
-  SPY falling in a real correction, not stock-picking skill. The one piece of real,
-  attributable edge so far is the ORCL short; ABNB, UNH, and (so far) PANW have all lost
-  money. Keep separating "beat the market" from "found an edge."
-- **Confidence scores are still too sparse to assess calibration.** Only ORCL (0.58, now a
-  big winner) and PANW (0.62, currently a loser) have explicit numeric confidence; ABNB and
-  UNH never got one. Keep tagging every new trade with both the playbook letter and a numeric
-  confidence -- revisit calibration once there are 5+ tagged, closed trades.
+  re-deriving from scratch every run.** Reused continuously; credit (HYG) has not cracked
+  at any point across the entire correction-to-recovery cycle logged so far, including
+  through the tariff scare (11-25) and the McGill-driven PANW dip (11-27).
+- **GLD/TLT moving in opposite directions is not a single signal -- the direction of the
+  divergence matters.** Gold selling off while bonds rally (GLD down, TLT up) was the
+  systemic de-grossing/stress tell seen repeatedly during the correction's worst week
+  (11-20). The reverse combo -- gold up, bonds down (seen 11-27, GLD +1.66%/TLT -0.55%) --
+  is a different, more benign pattern (read as a one-day inflation/tariff-relief reaction),
+  not the same stress signal. Don't pattern-match on "they diverged" alone; check which way.
+- **Don't credit cash with alpha -- isolate exactly which trades explain the account's
+  return each review, separate from "beat SPY," and watch the gap itself move.** Account
+  is -0.02% since inception over 17 trading days vs. SPY -5.02% over the same period --
+  still beating SPY, but the lead has nearly halved (from ~10pp to ~5pp) in one week
+  because SPY rallied hard on the NVDA-reinstatement catalyst while the account, sitting
+  mostly in cash, didn't participate. Sitting out a correction avoids the downside but also
+  forfeits the recovery rally -- being flat while SPY round-trips is not evidence of skill
+  in either direction. The one piece of real, attributable edge remains the closed ORCL
+  short; ABNB and UNH lost money, PANW is still open.
+- **Confidence scores are still too sparse to assess calibration.** Only ORCL (0.58,
+  closed +6.77% win) and PANW (0.62, open, currently +0.75% after round-tripping to -8%)
+  have explicit numeric confidence; ABNB and UNH never got one. Keep tagging every new
+  trade with both the playbook letter and a numeric confidence -- revisit calibration once
+  there are 5+ tagged, closed trades.
 - **New trades have all been sized at the low end of their conviction tier (ABNB 5%, UNH
-  5.9-6.2%, PANW ~6%) deliberately, to de-risk the still-unproven process.** Reasonable for
-  trades #1-3; still only one clearly-graded win (ORCL) against two closed losses (ABNB,
-  UNH) and one open loss (PANW) -- no evidence yet to justify sizing up across the board.
-- **When data feeds inside the brief disagree on a position's live price near a decision
-  point, don't trust either number blindly -- confirm with a fresh check before acting.**
-  Seen this review on both ORCL and PANW, where the "open positions" table price and the
-  "universe stats" live price diverged by 2-3% with the market closed for the weekend --
-  exactly the kind of gap that matters when a position is sitting within a point or two of
-  its written invalidation line (as PANW is now).
-- **The account enters next week in a confirmed technical correction (S&P -10% off highs,
-  2026-11-20), driven by an AI/semis factor unwind (AMD firmware allegation, Anthropic IPO
-  fizzle) rather than a credit event -- credit (HYG) still has not cracked.** Re-derive the
-  regime table fresh every run rather than assuming either the factor-unwind read or any
-  single day's AM/PM snapshot still holds; this correction has moved faster, session to
-  session, than anything logged in the account's first two weeks.
-- **A trailing stop locks in a floor on paper, but a weekend/overnight binary catalyst can
-  gap price straight through it, and the realized exit is whatever the gap lands on, not
-  the stop level.** ORCL short: stop trailed to ~110.6 Friday 11-20 (price 101.19, unrealized
-  +17-18%). Over the weekend NVDA reinstated Jensen Huang as CEO (resolving an
-  espionage-resignation saga), sparking a broad AI-complex relief rally; ORCL gapped from
-  101.19 straight to a 116.44 open Monday, never trading near 110.6 at all. Realized gain on
-  the cover was ~6.5% -- the gap-through cost roughly a third of the peak unrealized gain
-  versus what the written stop level implied. The thesis itself (debt/capex deterioration)
-  was never specifically about an NVDA-adjacent binary event, but ORCL's price is still
-  sentiment-linked to the broader AI-capex complex through the OpenAI/Stargate trade -- a
-  name can be correlated to a sector risk that isn't explicit in its own written invalidation
-  conditions. When sizing a position whose price is sentiment-linked to a name with its own
-  live binary event (even one not directly about the held position), weigh that gap risk
-  explicitly, especially for shorts where a gap-through is adverse.
-- **A real, fundamental, catalyst-driven reversal that validates closing a position in the
-  opposite direction does not, by itself, make that same catalyst's extended movers a good
-  new entry.** The NVDA reinstatement news that correctly triggered covering the ORCL short
-  (sector sympathy, thesis-relevant funding news) also drove NVDA/AMD/MU/LRCX/INTC +10-35%
-  intraday the same morning -- buying any of them at that point would have repeated the
-  AMD-Google-win mistake (real catalyst, but the move already happened before action was
-  possible). Closing a position and opening a new one can both be correctly triggered by the
-  same news without both being good trades; evaluate entry price and extension separately
-  from catalyst quality every time.
+  5.9-6.2%, PANW ~5.8-6.1%) deliberately, to de-risk the still-unproven process.**
+  Reasonable so far -- one clear win (ORCL, not equity-sized the same way since it was a
+  short), two closed losses (ABNB, UNH), one open position round-tripping near breakeven
+  (PANW). No evidence yet to justify sizing up across the board.
+- **A real, fundamental, catalyst-driven reversal that validates closing a position in
+  the opposite direction does not, by itself, make that same catalyst's extended movers a
+  good new entry.** The NVDA reinstatement news that correctly triggered covering the
+  ORCL short also drove NVDA/AMD/MU/LRCX/INTC +10-35% intraday the same morning -- buying
+  any of them at that point would have repeated the AMD-Google-win mistake. Closing one
+  position and opening a new one can both be correctly triggered by the same news without
+  both being good trades.
+- **A long stretch of no-trade runs (six-plus straight this week) is fine, even
+  commendable, when each run produces new, checkable information rather than restating the
+  prior read.** This week's passes (ORCL re-short structure confirmed but entry still
+  wrong-direction; AAPL base breakout right-direction but unconfirmed on thin volume; CRWD
+  still undigested post-M&A; healthcare rotation confirmed as one-day noise in hindsight)
+  were each a distinct, researched "not yet" rather than a repeated shrug. The discipline
+  worth protecting is not forcing a trade out of boredom on a stretch of correctly-passed
+  opportunities.
+- **Two different setups can both be "not actionable yet" for opposite reasons -- keep
+  them separate.** ORCL's entry signal this week was wrong-direction (a bounce extending,
+  not failing); AAPL's was plausibly right-direction but unconfirmed (thin holiday
+  volume). Conflating "not confirmed" with "wrong direction" would blur which one is
+  actually close to triggering.

@@ -1,92 +1,97 @@
 # Open positions: theses and exit plans
 
-_(2026-11-27 AM run, post-Thanksgiving half-day. Thin-volume session: SPY/QQQ/IWM/DIA all
-green (+0.45-0.7%), breadth broadening (IWM/DIA > QQQ as semis lag), HYG flat/firm. No
-trades -- seventh consecutive no-trade run.)_
+_(2026-11-28 weekly review. Market closed. ORCL short closed 2026-11-23 (+6.77%
+realized, see lessons.md). PANW is the only open position; it round-tripped from -8% back
+to +0.75% this week. Regime as of Friday 2026-11-27's close: SPY +1.62%/QQQ +2.66%/IWM
++1.86%/DIA +1.23% on the day, breadth broadening on a 5-day view (IWM +3.62%, DIA +3.54%
+vs. QQQ +0.92%), HYG flat (+0.11%, credit still hasn't cracked), SMH +2.96% on the day but
+still -18.31%/-16.3% vs. its 50/200d -- the AI/semis complex remains the one clearly
+unhealed factor even as the broader tape heals.)_
 
-## PANW — long, opened 2026-11-19 ~$364.03-364.65 (size ~5.8%), confidence 0.62
+## PANW — long, opened 2026-11-19 ~$364.03-364.65 (size ~6.1%), confidence 0.62
 [A] PEAD. Q1 FY27 reported 2026-11-18 after close: double beat (EPS $1.05 vs ~$0.97 est,
 revenue $3.45B vs ~$3.31B est, +39% YoY), RPO +35% YoY to $21B, raised FY26 guide above
-consensus on both revenue and EPS. Multiple analysts raised price targets same day
-(quality-confirming print). Gapped from Nov 18's 339.92 close to a 355.81 open and has
-held above the gap every session since (including the correction's worst days).
-- **Status (2026-11-27 AM): ~349.69 (-3.9% vs. entry), ~7.3 points above the 342.36
-  invalidation line, down -1.76% today in a green tape (underperforming today, unusually,
-  after several sessions of outperformance).** New risk: a former RVP (Dan McGill) sued
-  2026-11-25 in SDNY alleging management pressured resellers to book unapproved deals as
-  revenue and fired him as pretext after he raised it; company calls it "completely
-  meritless." Unresolved litigation from a single disgruntled ex-employee, no SEC action,
-  no restatement, no corroborating source yet -- treating as noise per the NVDA-scandal
-  precedent (a headline alone isn't a thesis break), but it is the first McGill-driven red
-  day and worth re-checking for follow-on scrutiny (analyst notes, other plaintiffs, SEC
-  inquiry) next run, same pattern to watch as UNH's compounding headlines. Consensus
-  analyst targets ~$403-416 (10 buy/5 hold/1 sell, no downgrades found at any point).
+consensus on both revenue and EPS. Multiple analysts raised price targets same day. Gapped
+from Nov 18's 339.92 close to a 355.81 open and has held above the gap every session since,
+including the correction's worst days and this week's McGill-lawsuit dip.
+- **Status (2026-11-28 review): ~366.81 (+0.75% vs. entry), fully recovered.** Dipped to
+  ~349.69 (-3.9%) on 2026-11-27 AM on a former-RVP lawsuit (Dan McGill, SDNY, alleging
+  management pressured resellers to book unapproved revenue and fired him as pretext;
+  company calls it "completely meritless"), then rallied hard into Friday's close
+  (+3.05% on the day) to close above entry. No follow-on scrutiny found yet (no new
+  plaintiffs, no SEC action, no analyst downgrade) -- three sessions in, this is tracking
+  as a single-source, company-denied headline that fades, not the UNH pattern (which
+  compounded with an independent regulatory action within 24 hours). Keep checking for
+  follow-on scrutiny every run regardless. Now back above its rising 50d (vs_sma50 +0.2%),
+  RSI 67.64 -- getting warm but not extended. Consensus analyst targets ~$403-416 (10
+  buy/5 hold/1 sell, no downgrades found at any point). New 2026-11-27 news:
+  Google Cloud/Fujitsu AI-security collaboration (incremental, not thesis-moving).
 - **Stop/invalidate:** a close below Nov 18's high, 342.36 (the actual gap boundary, not
   a round number). Exit without renegotiating if it closes below, regardless of the
-  still-intact fundamental story (repeat of the ABNB pattern: correct thesis, broken
-  technical level, exit anyway).
+  still-intact fundamental story.
 - **Target:** trail the rising 20d/50d as it extends; take partial profits into strength
-  rather than holding for a fixed number.
-- **Time exit:** if it stabilizes but stalls flat with no follow-through within ~2 weeks of
-  entry (by ~12-03), recycle the capital.
-- **Per playbook, do not add to this position while it remains below entry** ("never add
-  to losers") even on improving price action.
-- **Next decision point:** watch whether the McGill lawsuit attracts follow-on scrutiny
-  (other plaintiffs, analyst notes, SEC inquiry) the way UNH's political headline did, or
-  stays a single-source, company-denied claim that fades.
+  rather than holding for a fixed number. Now back in position to actually trail a stop
+  up for the first time since entry, since price is above entry and the 50d.
+- **Time exit:** if it stalls flat with no follow-through within ~2 weeks of entry (by
+  ~12-03), recycle the capital. With the position now above entry and trending, this is
+  less likely to bind, but still check.
+- **"Never add to losers" no longer applies mechanically since the position is now above
+  entry, but that alone isn't a reason to add either.** Only add on a deliberate
+  conviction increase (e.g., the McGill story conclusively fading with zero follow-on
+  scrutiny over another week), not just because price is green.
+- **Next decision point:** keep checking whether the McGill lawsuit attracts follow-on
+  scrutiny; re-assess sizing once there's another full week of clean price action above
+  the 50d.
 - **Competitive note (2026-11-23):** CrowdStrike's $43.9B acquisition of Zscaler
   consolidates endpoint + network security into one of PANW's biggest rivals. Not acting
-  on this; too early and indirect to move the thesis either direction. Re-assess if
-  PANW's own commentary or analyst notes address it directly.
+  on this; too early and indirect to move the thesis either direction.
 
 ## Watchlist
 
-- **Regime, 2026-11-27 AM (post-Thanksgiving half-day, thin volume): SPY/QQQ/IWM/DIA all
-  green (+0.45-0.7%), breadth broadening (IWM +2.48%/DIA +2.7% over 5d vs QQQ -1.12%, semis
-  still the lag).** HYG flat (+0.04%) -- credit still has not cracked. GLD +1.66%/TLT
-  -0.55% today -- opposite signs, not the de-grossing "both move together" pattern seen
-  repeatedly last week; likely just a one-day inflation/tariff-relief reaction, not
-  re-derivable as systemic stress. Treat today's read cautiously -- a holiday half-day
-  on a fraction of normal volume shouldn't be trusted to confirm any breakout/rollover
-  signal; re-derive properly Monday.
-- **AMD/NVDA/AVGO/MU/INTC/AMAT/LRCX/SMH complex — still well below their 50-day MAs.**
-  NVDA still red today (-2.2%) even as the broader tape is green -- the complex is not
-  participating in today's bounce. Still a flush/downtrend, not a failed rally or a base.
-  Passed again on both directions.
-- **ORCL — bounce off the 99.34 low (2026-11-25) is extending, not failing: premarket/today
-  trading ~104-108, up from Wednesday's 103.88 close, aided by a broad AI-complex relief
-  bounce.** Fundamental case keeps getting independently stronger (record CDS ~356bps,
-  ~9% bond yields reported this week, debt-funded data-center buildout) but the playbook D
-  entry (failed rally rolling back over) still has not triggered -- today's bounce is
-  extending, the opposite of the trigger. Keep waiting; don't chase the fundamental story
-  into a bounce. Next earnings 2026-12-14 after close.
-- **VRTX — -9.6% on 2026-11-27: FDA extended the review for povetacicept (IgA nephropathy)
-  by up to 3 months (Nov 30 → Feb 28 target date) plus a Form 144 insider-sale filing.**
-  Company-specific regulatory news, not market-wide -- does not qualify as playbook E
-  (oversold quality bounce requires market-wide, not company-specific, news). Not a
-  position, not actionable; JPM kept Buy/$570 target, calling it a timeline delay not a
-  thesis change for VRTX itself, but that's their call to make, not a reason for us to buy
-  a name we don't follow closely.
-- **AAPL — basing tightly just under its highs: ~340-358 range for 6+ weeks, RSI 64,
-  +3.68% vs 50d, +16.92% vs 200d, only -1.38% off the 52-week high, new local high (358.91)
-  today.** Structurally close to a playbook C base breakout, but today's volume (~4M vs a
-  normal 35-60M) can't confirm anything on a holiday half-day. Re-check Monday with real
-  volume before acting -- if it holds the range and breaks out on volume, that's a
-  candidate; if it fades back into the range, it's just noise.
-- **CRWD — $43.9B Zscaler acquisition (2026-11-23) still digesting; sharp volatility since
-  (bottomed 194.7 on 11-25, bounced to 210.83 today).** No clear failed-rally re-short or
-  basing-long structure yet. Keep watching.
-- **Healthcare/biotech rotation (2026-11-24) faded by 2026-11-25/26 -- confirmed as a
-  one-day bounce (Sanofi/Insmed deal, Cogent FDA approval), not sustained.** Still watch
-  for a genuine pullback-to-50d entry in a leader (REGN/GILD) rather than a rotation-day
-  pop -- note VRTX disqualifies itself today on its own FDA-specific bad news.
+- **Regime, 2026-11-28 (derived from Friday 11-27's full-day close, a post-Thanksgiving
+  half-day but the session's final numbers, not the thin AM read):** SPY/QQQ/IWM/DIA all
+  green (+1.2-2.7% on the day), breadth broadening on a 5-day view. HYG flat -- credit
+  still hasn't cracked through the entire correction-to-recovery cycle. GLD +1.95%/TLT
+  -1.05% today (opposite directions, but read as a benign inflation/tariff-relief
+  reaction per lessons.md, not the stress-signal combo seen during the worst of the
+  correction). SMH still badly lagging on every timeframe (-18.31%/-16.3% vs. 50d/200d)
+  despite today's bounce -- the AI/semis complex is the one unhealed factor. Re-derive
+  properly Monday with a normal full session.
+- **AMD/NVDA/AVGO/MU/INTC/AMAT/LRCX/SMH complex — still well below their 50-day MAs**
+  despite repeated bounces (NVDA reinstatement rally 11-23, partial fade 11-24,
+  tariff-driven flush 11-25, bounce again by 11-27). No base, no failed rally confirmed
+  in either direction all month. Keep passing until one actually forms.
+- **ORCL — the failed-rally re-short setup is structurally real (bounced to 118.7 on
+  11-23, three lower closes to a new 52-week low 99.34 on 11-25, record ~356bps CDS,
+  ~9% bond yields) but the entry trigger keeps not firing.** As of 11-27 it's extending a
+  bounce off that 99.34 low (trading ~104-108), the opposite of a failed rally rolling
+  back over. Keep waiting for the bounce to actually fail before re-shorting -- don't
+  chase the strengthening fundamental story into an extending bounce (see lessons.md).
+  Next earnings 2026-12-14 after close.
+- **AAPL — basing tightly just under its highs (~340-358 range for 6+ weeks), RSI 64-66,
+  +4.45% vs 50d, +17.79% vs 200d, new local high 358.68-358.91 on 2026-11-27.** The
+  11-27 new high came on holiday-thin volume (~4M vs. 35-60M normal) -- cannot confirm a
+  playbook C base breakout on that volume. **First check Monday (12-01, first normal
+  full-volume session): if it holds the range/breaks out on real volume, that's a live
+  candidate; if it fades back into the range, it was just drift.**
+- **CRWD — still digesting the $43.9B Zscaler acquisition (announced 11-23), swung from
+  194.7 (11-25 low) to 217 (11-27).** No clear failed-rally short or basing-long structure
+  yet. Keep watching, no action.
+- **Healthcare/biotech rotation (11-24) confirmed by 11-25 as a one-day bounce** (Sanofi/
+  Insmed deal, Cogent FDA approval), not sustained -- XLV/XBI gave back part of the pop.
+  Still watch for a genuine pullback-to-50d entry in a leader (REGN/GILD, both well
+  extended/RSI 60-72 as of 11-28, no pullback currently available) rather than chasing a
+  rotation-day pop.
+- **VRTX — not held, not actionable.** -5.25% to -9.6% this week on a company-specific
+  FDA review delay (povetacicept, IgA nephropathy, now targeted 2027-02-28) plus an
+  insider Form 144 filing -- correctly disqualifies as a playbook E oversold bounce
+  (requires market-wide, not company-specific, news).
 - **V/MA (payments, defensive-quality financials) — already bounced well off the 11-20
-  low before the prior screen; not re-examined this run.** Re-screen if either pulls back
-  to the 50d again.
+  low before the pullback-in-leader window closed; not re-examined this run.** Re-screen
+  only if either pulls back to the 50d again.
 - **Managed care (UNH/CVS) — still disqualified.** CMS's "CRUSH" Medicare Advantage audit
   proposal (comment period through 2027-01-19) and UNH's star-ratings lawsuit against CMS
-  (filed 2026-11-19) both remain unresolved; UNH also closing Medicare Advantage plans in
-  Idaho (2026-11-27, minor/local). Re-check only once the comment period closes or the
-  lawsuit resolves.
+  (filed 2026-11-19) both remain unresolved. Re-check only once the comment period closes
+  or the lawsuit resolves.
 - **Energy majors (COP/CVX/XOM/OXY) — last checked still disqualified on a bearish oil
-  supply-glut driver; not re-examined this run.**
+  supply-glut driver; not re-examined this review.**
