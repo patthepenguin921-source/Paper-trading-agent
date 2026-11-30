@@ -125,3 +125,12 @@ and a PANW litigation headline, none of which triggered a qualifying setup.)_
   not failing); AAPL's was plausibly right-direction but unconfirmed (thin holiday
   volume). Conflating "not confirmed" with "wrong direction" would blur which one is
   actually close to triggering.
+- **A large, single-day move in an open position with no one dominant headline is a
+  trigger to actively research the driver, not just log the P/L.** PANW gapped +6% on
+  2026-11-30 with nothing that size in the news feed; three web searches surfaced a
+  diffuse cluster (continued analyst PT raises, a lawsuit still not compounding, soft
+  PR) rather than one clean catalyst. Treating an unexplained outsized gap as "strength
+  to trim into" per the position's own pre-written exit plan, rather than as "confirmed
+  new information that justifies holding full size," is the more conservative default
+  when no single cause can be pinned down -- revisit once there's a real explanation or
+  the gap either holds or fills.
