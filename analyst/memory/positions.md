@@ -1,14 +1,18 @@
 # Open positions: theses and exit plans
 
-_(2026-12-01 AM update. ORCL short closed 2026-11-23 (+6.77% realized, see lessons.md).
-PANW is the only open position, unchanged this run -- price pulled back modestly from
-11-30's 406.42 close to ~398.40, no outsized move either way, so no further trim or
-action. Regime: SPY/QQQ green (+0.75%/+1.13%), IWM flat (+0.07%). SPY now back above its
-200d but still below its 50d -- recovering/choppy, not a confirmed risk-on trend. HYG calm,
-credit still hasn't cracked. GLD +0.49%/TLT -1.36% -- gold up, bonds down, the benign/
-inflation-relief combo, not the stress-tell direction. SMH +2.89% today but still -13.3%/
--12.1% vs. 50d/200d -- still unhealed. New: oil spiked (+4.65% USO) on Iran/Strait-of-Hormuz
-tanker attacks; energy equities only moved modestly (0.7-2%) -- not yet actionable.)_
+_(2026-12-01 PM update. ORCL short closed 2026-11-23 (+6.77% realized, see lessons.md).
+PANW is the only open position, unchanged this run -- price ~397.39 (-1.58% on the day),
+essentially flat vs. the AM check, no outsized move either way, so no further trim or
+action. Regime unchanged from AM: SPY/QQQ green, IWM flat, back above the 200d but below
+the 50d -- recovering/choppy. HYG calm, credit still hasn't cracked. Semis/AI complex
+rallied hard again (AVGO +6.1%, AMD +8.5%, INTC +5.9%, MU +6.0%) on Jensen Huang's
+congressional testimony easing export-control fears plus analyst upgrades (AVGO, PLTR) --
+real catalysts but already fully priced by the time of this check; AVGO/TXN are now
+marginally above their 50d but it's a V-shaped bounce with no base, not a pullback entry.
+Oil spiked further (USO) on fresh Iran mine attacks near the Strait of Hormuz -- confirmed
+via web search this is an escalation of a closure that has already run ~275 days, not a
+fresh shock; energy equities still only up 0.5-2% against the ~5% crude move, so it
+remains unconfirmed/not actionable.)_
 
 ## PANW — long, opened 2026-11-19 ~$364.03-364.65, trimmed 25% + 20% of remainder on 2026-11-30 (size ~3.9% as of 2026-12-01), confidence 0.6
 [A] PEAD. Q1 FY27 reported 2026-11-18 after close: double beat (EPS $1.05 vs ~$0.97 est,
@@ -16,12 +20,10 @@ revenue $3.45B vs ~$3.31B est, +39% YoY), RPO +35% YoY to $21B, raised FY26 guid
 consensus on both revenue and EPS. Gapped from Nov 18's 339.92 close to a 355.81 open and
 has held above that gap every session since, including the correction's worst days and
 the McGill-lawsuit dip.
-- **Status (2026-12-01 ~10:00 ET): ~398.40 (+9.4% vs. entry), -1.4% vs. yesterday's
-  406.42 close** -- a modest pullback, not an outsized move either way, so no action
-  taken. RSI 70.6, still extreme-overbought. Fundamentals thesis remains intact and
-  unbroken. Re-checked the McGill lawsuit via web search: still no new plaintiffs, no SEC
-  action, no downgrade nine days after filing; company calls allegations "meritless" --
-  pattern continues to not compound the way UNH's did.
+- **Status (2026-12-01 PM, ~397.39, -1.58% on the day): essentially flat vs. the AM
+  check (~398.40)** -- no outsized move either way, no action taken. Fundamentals thesis
+  remains intact and unbroken. McGill lawsuit still not compounding (no new plaintiffs,
+  no SEC action, no downgrade).
 - **Stop/invalidate (set 2026-11-30 PM, unchanged):** a close below ~379 (11-30's
   open/low, the floor of that day's gap). Giving back the whole post-trim move would mean
   the sector-rally extension failed.
@@ -40,24 +42,35 @@ the McGill-lawsuit dip.
 
 ## Watchlist
 
-- **Regime, 2026-12-01 ~10:00 ET:** SPY +0.75%/QQQ +1.13% green, IWM flat (+0.07%). SPY
-  now back above its 200d (+0.9%) but still below its 50d (-2.35%) -- recovering/choppy,
-  not a confirmed risk-on trend. HYG calm -- credit still hasn't cracked through the
+- **Regime, 2026-12-01 ~14:45 ET (PM):** SPY +0.94%/QQQ +1.74% green, IWM +0.82%. SPY
+  still back above its 200d but below its 50d -- recovering/choppy, not a confirmed
+  risk-on trend, unchanged read from the AM check. HYG calm -- credit still hasn't cracked
+  through the
   entire correction-to-recovery cycle. GLD +0.49%/TLT -1.36% -- gold up, bonds down, the
   benign/inflation-relief direction, not the gold-down/bonds-up stress-tell combo. SMH
   +2.89% on the day, but still -13.3%/-12.1% vs. 50d/200d -- the AI/semis complex remains
   the one unhealed factor even as it bounces hard again (NVDA +4.47%, AMD +5.12%, AVGO
   +3.67%, MU +2.8%).
-- **Oil/energy — new item (2026-12-01): USO +4.65% on Iran/Strait-of-Hormuz tanker
-  attacks (Iran's Revolutionary Guards reported mining two tankers, barred 26 more
-  service ships), partly offset by rising Gulf exports (~12.5M bpd).** Energy majors only
-  moved modestly (XOM +0.79%, CVX +0.70%, COP +1.38%, OXY +1.98%) -- equities haven't
-  confirmed the move, and a geopolitical shipping-attack premium is prone to reversing on
-  any de-escalation headline. Not actionable yet; re-check if energy majors start
-  confirming (above rising 50d) or the news develops further.
-- **AMD/NVDA/AVGO/MU/INTC/AMAT/LRCX/SMH complex — still well below their 50-day MAs**
-  despite repeated large bounces all month. No base, no failed rally confirmed in either
-  direction. Keep passing until one actually forms.
+- **Oil/energy — USO spiking further (2026-12-01 PM) on Iran mines hitting 3 tankers near
+  the Strait of Hormuz.** Confirmed via web search this is an escalation of a closure that
+  has already run ~275 days (since Israel/US struck Iran in late February 2026), not a
+  fresh one-day shock -- Iran has said it won't reopen the strait absent US concessions.
+  Energy majors still only up 0.5-2% against a ~5% crude move -- equities haven't priced
+  this as durable. Not actionable yet; re-check if energy majors start confirming (above
+  rising 50d) or there's a real de-escalation/escalation inflection.
+- **AMD/NVDA/MU/INTC/AMAT/LRCX/SMH complex — still well below their 50-day MAs** despite a
+  third straight day of large bounces (Huang's 12-01 congressional testimony on export
+  controls the latest driver). No base, no failed rally confirmed. **AVGO is the first name
+  in the complex to cross back above its 50d (today, on a Morgan Stanley "top pick"
+  upgrade + continued bounce from the 278 low on 11-25) but it's a V-shaped bounce with no
+  base -- off_52w_high still -30%, still below its 200d. Doesn't qualify as pullback-in-
+  leader (not pulling back) or base breakout (no base). TXN similarly bounced back above
+  both 50d/200d today (+4%) off the same 11-20/11-25 lows -- same disqualification, chasing
+  a V, not basing.** Keep passing on the whole complex until an actual base or failed rally
+  forms.
+- **PLTR +7.9% (2026-12-01) on Stifel ($205 PT) and Bernstein ($274 PT) buy-rating
+  initiations.** Real catalyst, already fully priced by the time of the check -- "don't
+  chase" applies. Not held, no action.
 - **ORCL — the failed-rally re-short setup is structurally real (record ~356bps CDS,
   ~9% bond yields, new 52-week low 99.34 on 11-25) but the entry trigger keeps not
   firing.** As of 2026-12-01 it's extended the bounce further to ~111.13, up from 110.44

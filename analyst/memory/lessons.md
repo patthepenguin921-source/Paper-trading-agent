@@ -134,3 +134,13 @@ and a PANW litigation headline, none of which triggered a qualifying setup.)_
   new information that justifies holding full size," is the more conservative default
   when no single cause can be pinned down -- revisit once there's a real explanation or
   the gap either holds or fills.
+- **A macro/geopolitical headline that sounds like a fresh shock can actually be an
+  escalation of an already-running, partially-priced situation -- check how long the
+  underlying condition has existed before treating the day's headline as new information.**
+  2026-12-01's "Iran mines hit tankers near the Strait of Hormuz" read as a fresh shock in
+  the AM pass; a PM web search found the strait has effectively been closed to normal
+  shipping for ~275 days (since Israel/US struck Iran in late February 2026). The trading
+  conclusion didn't change (energy equities still hadn't confirmed the move either way),
+  but the framing matters for next time: a long-running, already-not-fully-priced risk
+  escalating further is a different animal from a genuine surprise, and is more prone to
+  reversing or being shrugged off than a true one-off shock would be.
