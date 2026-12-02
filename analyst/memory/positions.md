@@ -1,15 +1,34 @@
 # Open positions: theses and exit plans
 
-_(2026-12-02 AM update. PANW closed this run -- sold the full remaining position (~3.9% of
-equity, +8.2% unrealized) on Michael Burry's public short announcement plus concurrent
-insider selling; see lessons.md for the full reasoning. Account is now effectively all
-cash. ORCL short remains closed (+6.77% realized 2026-11-23).)_
+_(2026-12-02 PM update. No trades this run -- all cash since PANW closed this morning.
+ORCL short remains closed (+6.77% realized 2026-11-23).)_
 
 ## No open positions
 
 ## Watchlist
 
-- **PANW (closed today, not held) — Michael Burry announced a short today with a specific
+- **Rotation day continued into the PM session: tech/semis still selling (QQQ -0.33%, SMH
+  -1.79%, NVDA -2.6%, AMAT -3.33%) while healthcare/financials/cyclicals stayed bid (XLV
+  +1.65%, XLF +0.91%, DIA +0.79%).** Checked three candidate setups and found none
+  confirmed: (1) TMO +4.1% on real FDA-clearance/cold-storage news but the spike only
+  reached ~704, still under its Nov 723-727 highs -- a bounce within a 2.5-month choppy
+  range (650-725), not a breakout. (2) V/MA bounced +1.85%/+2.04% but both stayed under
+  their early-November highs (441/681) -- same within-range bounce pattern, not a base
+  breakout. (3) CRWD reversed from -3.1% intraday to +1.34% on a UBS conference
+  appearance + AWS collab news, but RSI 53 and still -3.2% below its 50d -- not a pullback
+  entry, not a confirmed reclaim either. Re-screen any of these only if they actually clear
+  their recent highs on volume (breakout) or pull back cleanly to the 50d with RSI 35-45
+  (pullback).
+- **VRTX bounced +2.87% off its post-11-27 FDA-driven gap-down range (517-540 since), but
+  the drop was company-specific, not market-wide, so it doesn't qualify as playbook E
+  (oversold quality bounce) even though it's above its 200d.** No clean playbook fit. Watch
+  only if it clears ~540 on volume (would start to look like basing) or forms a genuine
+  higher low.
+- **ORCL — printed an intraday low of 104.28 today (undercutting recent 107-108 support)
+  before closing back near 107.9.** Still inside the existing 99.34-116.44 bounce range --
+  not a confirmed failed-rally break yet, but the weakest close of the bounce so far. Keep
+  watching for a close that actually breaks and holds below ~104. Next earnings 2026-12-14.
+- **PANW (closed 12-02 AM, not held) — Michael Burry announced a short that day with a specific
   earnings-quality critique: GAAP operating income was $96M last quarter vs. $1.06B
   adjusted (add-backs: $622M stock comp, $282M deal amortization, $55M deal costs), and
   organic revenue growth is closer to ~18% vs. the 39% headline once ~$30B of mostly
@@ -26,27 +45,11 @@ cash. ORCL short remains closed (+6.77% realized 2026-11-23).)_
   back to a real base with billings/NGS ARR confirming the beat still stands; re-screen as a
   playbook D short only if it actually breaks its rising 50d/200d on a failed rally (it
   hasn't -- still +7% above 50d, +36% above 200d as of today).
-- **CRWD — named alongside PANW in Burry's short basket, -3.1% today (to 225.67).** Still
-  below its 50d (-7.4%) despite being above its 200d (+25.24%) -- still digesting the $43.9B
-  Zscaler acquisition (announced 11-23). No clear failed-rally short or basing-long structure
-  yet. Keep watching, no action.
-- **Rotation day, 2026-12-02: tech/semis sold off (NVDA -3.8%, INTC -3.6%, AMAT -3.17%,
-  LRCX -3.2%, CRWD -3.1%, SMH -2.07%, QQQ -0.52%) while value/cyclicals/financials/healthcare
-  majors were bid (XLF +1.21%, XLE +1.38%, XLI +1.07%, XLV +1.97%, most pharma +2-3%, DIA
-  +0.91%).** No single macro driver found (web search on the day's news was noisy/
-  contradictory with conflicting index-level figures from different sources) -- reads as
-  profit-taking after the week's sharp semis bounce rather than a confirmed factor rotation.
-  Regime read unchanged: SPY above 200d/below 50d, HYG calm, credit hasn't cracked.
 - **SBUX — marginal new 52-week high today (111.35, off_52w_high -0.04%) but on thin,
   partial same-day volume (586K vs. ~5-10M normal).** Grinding up in a slow channel for
   6+ weeks, not a tight base; RSI 54.77 (not a pullback entry either). No confirmed breakout
   -- same discipline as the AAPL thin-volume trap earlier this cycle. Re-screen only on a
   normal-volume confirmation above ~111.4.
-- **ORCL — the failed-rally re-short setup is structurally real (record ~356bps CDS, ~9%
-  bond yields, new 52-week low 99.34 on 11-25) but the entry trigger keeps not firing.**
-  Bounced to 107.52 today (down slightly from 111.13 Monday, -1.54% today) -- the first
-  pullback in the bounce itself, worth watching for a genuine failed-rally entry, but one
-  down day isn't confirmation yet. Next earnings 2026-12-14 after close.
 - **AAPL — base breakout attempt confirmed failed on real volume (11-30).** No new
   information this run; re-screen only on a fresh push through ~359 on real volume.
 - **GOOGL — AI-agent rally (+6.49% on 12-01) already fully priced by the time of any check;
