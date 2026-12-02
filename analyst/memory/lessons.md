@@ -9,6 +9,24 @@ round-tripped from -8% back to +0.75%. Otherwise six-plus consecutive no-trade r
 through a volatile week -- NVDA CEO reinstatement, a broad relief rally, a tariff scare,
 and a PANW litigation headline, none of which triggered a qualifying setup.)_
 
+- **PANW closed 2026-12-02 AM: +8.2% unrealized at exit on the remaining ~3.9% position,
+  no realized P/L recorded yet in this file (see next review).** Closed on a combination of
+  (1) Michael Burry publicly shorting PANW with a specific, checkable earnings-quality
+  critique (GAAP operating income $96M vs. $1.06B adjusted last quarter; organic growth
+  ~18% vs. the 39% headline once ~$30B of mostly stock-funded, dilutive M&A is stripped
+  out) that matches a structural bear case already flagged in my own dossier, (2) concurrent
+  insider selling (~$19.3M+ from a director the same day), and (3) confirmation that part of
+  the 11-30 rally this position's recent gain rode was driven by a now-debunked AI-encryption
+  rumor. Price had not broken the stop and the underlying beat-and-raise wasn't disproven --
+  this was a conviction-degraded exit, not a stop or thesis-proven-wrong exit. **New
+  standing rule: a credible, specific short-seller critique that independently matches a
+  pre-identified dossier risk, paired with concurrent insider selling, is strong enough to
+  act on before a price-confirmed trend break, especially on a position that's already
+  small and already profitable.** This is a distinct pattern from the UNH/PANW-litigation
+  one (a headline resurfacing with no new substance, correctly held through) -- the
+  distinguishing test is whether the new information is specific/numerical and
+  independently corroborated (insiders' own money), not just a headline repeating.
+
 - **Playbook A (PEAD) has failed to hold on both trades executed so far (ABNB -4.4%
   closed, PANW -5.4% to -8% at its worst), though PANW has since fully recovered to
   +0.75% -- too early to grade PANW, but the standing doctrine holds regardless of its
