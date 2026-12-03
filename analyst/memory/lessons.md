@@ -162,3 +162,13 @@ and a PANW litigation headline, none of which triggered a qualifying setup.)_
   but the framing matters for next time: a long-running, already-not-fully-priced risk
   escalating further is a different animal from a genuine surprise, and is more prone to
   reversing or being shrugged off than a true one-off shock would be.
+- **A correctly-reasoned, conviction-based exit (not a stop) can be followed almost
+  immediately by a sharp rally in the opposite direction on completely unrelated news --
+  that doesn't retroactively make the exit wrong.** PANW rallied +15.6% the same
+  afternoon it was closed (2026-12-02 AM exit on the Burry earnings-quality critique +
+  insider selling) purely because of an unrelated NSA post-quantum-cryptography warning
+  that lifted the whole cybersecurity peer group (CRWD, IBM, CSCO all +8-16% too). The
+  Burry thesis is neither confirmed nor denied by that move. Distinct from the ORCL
+  gap-through lesson (that was about a stop being a risk-control exit, not a thesis
+  verdict) -- this is about not letting hindsight on an unrelated catalyst re-litigate a
+  discretionary exit that was reasonable with the information available at the time.
