@@ -162,6 +162,19 @@ and a PANW litigation headline, none of which triggered a qualifying setup.)_
   but the framing matters for next time: a long-running, already-not-fully-priced risk
   escalating further is a different animal from a genuine surprise, and is more prone to
   reversing or being shrugged off than a true one-off shock would be.
+- **When one headline hits an entire basket of correlated names, the basket member
+  whose bull/bear case is a single-counterparty concentration story is the precise,
+  actionable trigger -- the others, where the same headline is merely one of several
+  diffuse factors, are not, even though the chart move looks identical across all of
+  them.** 2026-12-04: a WSJ report that OpenAI's revenue stalled ~20% below target hit
+  NVDA/AMD/AVGO/MU/ORCL together (-6% to -9%), but only ORCL's dossier bear case is
+  explicitly "a debt-funded capex binge concentrated on a single cash-burning
+  customer" (OpenAI = ~45% of its backlog, against $125B+ debt) -- so only ORCL got
+  shorted (playbook D, re-entry on a range-floor breakdown). NVDA/AMD/AVGO/MU have
+  diversified customer bases and more diffuse bear cases (capex cycle, margins,
+  competition), so the same headline is relevant to them but isn't a precise trigger --
+  shorting them here would have been chasing an existing flush, not acting on a
+  matched catalyst.
 - **A correctly-reasoned, conviction-based exit (not a stop) can be followed almost
   immediately by a sharp rally in the opposite direction on completely unrelated news --
   that doesn't retroactively make the exit wrong.** PANW rallied +15.6% the same
