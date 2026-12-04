@@ -1,32 +1,52 @@
 # Open positions: theses and exit plans
 
-_(2026-12-04 AM update. Opened one new short: ORCL.)_
+_(2026-12-04 PM update. Held ORCL short; thesis independently confirmed by credit
+markets and a court ruling same day.)_
 
 ## ORCL — short, re-entry
-- **Entry:** 2026-12-04 AM, ~100.33, ~5% of equity. Confidence 0.63.
+- **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.9% of equity. Confidence 0.63.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
-  single cash-burning customer). A WSJ report today that OpenAI's annualized revenue
-  has stalled near $50B (~20% below its internal Q4 target) is a direct, specific hit
-  to that counterparty-concentration risk. Technically, today's close broke below the
+  single cash-burning customer). A WSJ report that OpenAI's annualized revenue has
+  stalled near $50B (~20% below its internal Q4 target) is a direct, specific hit to
+  that counterparty-concentration risk. Technically, the 12-04 close broke below the
   99.34-116.44 range ORCL had chopped in since 11-20 (prior closing low was 101.19) on
-  this fresh, same-day catalyst — the failed-rally breakdown I'd been waiting for since
-  covering the first ORCL short on 11-23.
+  this fresh catalyst — the failed-rally breakdown I'd been waiting for since covering
+  the first ORCL short on 11-23.
+- **12-04 PM confirmation (same day, independent of the entry trigger):** 5-year CDS
+  widened to a fresh record ~393bps (+~23bps today); bond yields hit record highs
+  (2031s ~8.47%, 2036/2050s ~8.7-8.9%); a NY state judge denied Oracle's motion to
+  dismiss a bondholder class action (Ohio Carpenters' Pension Plan et al.) alleging
+  Oracle concealed its OpenAI concentration risk and planned further debt issuance in
+  an $18B September-2025 notes offering. Price, credit derivatives/cash bonds, and now
+  a legal ruling all independently point the same direction same-day — stronger
+  corroboration than the entry had alone. Did not add to the position: already near
+  target size, and the move was already large intraday (adding would be chasing the
+  day's move, not confirming on fresh structure).
 - **Target:** trail the stop down as it falls; next real support near the 2025-26 lows
   if credit/backlog fears deepen.
 - **Stop:** a close back above ~108 (the pre-breakdown level) invalidates the fresh
-  breakdown thesis — cover, no renegotiating.
+  breakdown thesis — cover, no renegotiating. Unchanged for now; only one day of new
+  structure since the breakdown, plenty of room at 98.22.
 - **Time/event exit:** cover ahead of the 2026-12-14 earnings print by default.
   Historical ORCL earnings moves are ±5-15% (once +36%) — too binary to hold a short
   through without a fresh, specific reason (widening CDS spreads, a credit downgrade)
-  to stay in.
+  to stay in. Note the CDS/yield records and surviving lawsuit are exactly that kind
+  of reason if they're still live by 12-14 — revisit the hold-through-earnings default then.
 - **What would invalidate the thesis entirely:** OpenAI funding/revenue concerns are
   resolved (new financing round, revenue re-acceleration confirmed), or Oracle
   diversifies RPO with non-OpenAI wins at scale.
 
 ## Watchlist
 
+- **New macro data point (2026-12-04): November payrolls fell -6k (vs +90k expected,
+  consensus badly missed, ~78k of downward revisions to Sep/Oct), while the Fed is
+  still ~92.5% priced (CME FedWatch) to hike next week.** Weak-labor + still-hawkish-Fed
+  is an unusual combination worth tracking, but credit (HYG flat) didn't crack today —
+  no regime change yet, broadened today's selling into cyclicals/DIA/XLI rather than
+  staying purely AI-capex-contained, with defensives (XLP/XLV/XLRE) green. Re-check
+  after the 12-dec FOMC decision.
 - **AI-capex complex selloff (2026-12-04): NVDA -7.65%, AMD -8.59%, AVGO -7.06%,
   MU -6.3%, LRCX -6.81%, AMAT -6.25%, INTC -6.91%, SMH -5.74%, QQQ -2.1%, vs. SPY
   -0.99%, IWM +0.19%, HYG flat.** Driven by a WSJ report that OpenAI's revenue has

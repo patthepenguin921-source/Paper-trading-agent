@@ -185,3 +185,15 @@ and a PANW litigation headline, none of which triggered a qualifying setup.)_
   gap-through lesson (that was about a stop being a risk-control exit, not a thesis
   verdict) -- this is about not letting hindsight on an unrelated catalyst re-litigate a
   discretionary exit that was reasonable with the information available at the time.
+- **Multi-domain, same-day confirmation (price + credit derivatives/bonds + a legal
+  ruling all independently pointing the same direction) is a more unusual and
+  higher-conviction signal than confirmation from a single source, and is a reason to
+  hold size with confidence -- but confirmation that the thesis is right is not the
+  same as a good moment to add size.** 2026-12-04 PM: the new ORCL short's exact
+  single-customer-concentration bear case got hit simultaneously by a record CDS
+  widening (~393bps), record bond yields (~8.5-8.9%), and a NY judge denying Oracle's
+  motion to dismiss a bondholder suit alleging the same concentration risk was
+  concealed. Held the position at its existing ~4.9% size rather than adding, because
+  the stock had already moved most of the day's range by the time of the check --
+  scaling in on confirmation means fresh structure, not chasing a move already mostly
+  captured. Too early to grade the outcome; logged as a pattern to watch.
