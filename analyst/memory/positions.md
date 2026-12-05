@@ -1,10 +1,12 @@
 # Open positions: theses and exit plans
 
-_(2026-12-04 PM update. Held ORCL short; thesis independently confirmed by credit
-markets and a court ruling same day.)_
+_(2026-12-05 weekly review update. No change since 12-04 PM — market closed over the
+weekend, no new trading sessions. PANW's trade is fully closed and graded (+9.54%
+realized, see lessons.md); ORCL short is the only open position.)_
 
 ## ORCL — short, re-entry
-- **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.9% of equity. Confidence 0.63.
+- **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.9% of equity. Confidence 0.63. Currently
+  ~97.52 (Friday 12-04 close), +2.61% unrealized.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
