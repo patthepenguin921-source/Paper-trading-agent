@@ -1,12 +1,21 @@
 # Open positions: theses and exit plans
 
-_(2026-12-05 weekly review update. No change since 12-04 PM — market closed over the
-weekend, no new trading sessions. PANW's trade is fully closed and graded (+9.54%
-realized, see lessons.md); ORCL short is the only open position.)_
+_(2026-12-07 AM update. ORCL extended its breakdown to a fresh 3-year low on
+continuing OpenAI-concentration/credit fears; stop trailed down. No new trades. PANW's
+trade is fully closed and graded (+9.54% realized, see lessons.md); ORCL short is the
+only open position.)_
 
 ## ORCL — short, re-entry
-- **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.9% of equity. Confidence 0.63. Currently
-  ~97.52 (Friday 12-04 close), +2.61% unrealized.
+- **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
+  ~94.0-94.3 (2026-12-07), +6.1% unrealized.
+- **2026-12-07 update:** stock fell another -3.57% to a fresh 3-year/42-month low
+  (94.27 intraday low 92.27), continuing on the same OpenAI-concentration/credit-risk
+  complex, no fresh catalyst needed — thesis still playing out exactly as entered.
+  Oracle confirmed its Q2 FY2027 earnings release date as **2026-12-14** (per today's
+  company announcement) — the hold-through-earnings decision still needs to be made
+  deliberately before then. No size change: already near target, and trimming a
+  working short with the thesis still intact and un-invalidated would be cutting a
+  winner early, not managing risk.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
@@ -28,9 +37,10 @@ realized, see lessons.md); ORCL short is the only open position.)_
   day's move, not confirming on fresh structure).
 - **Target:** trail the stop down as it falls; next real support near the 2025-26 lows
   if credit/backlog fears deepen.
-- **Stop:** a close back above ~108 (the pre-breakdown level) invalidates the fresh
-  breakdown thesis — cover, no renegotiating. Unchanged for now; only one day of new
-  structure since the breakdown, plenty of room at 98.22.
+- **Stop:** trailed down 2026-12-07 to a close back above ~103 (this week's
+  pre-continuation swing high, 12-02/12-03 area) from the prior ~108 — the breakdown
+  has extended further and ~108 now gives back too much of the move. Cover, no
+  renegotiating, if hit.
 - **Time/event exit:** cover ahead of the 2026-12-14 earnings print by default.
   Historical ORCL earnings moves are ±5-15% (once +36%) — too binary to hold a short
   through without a fresh, specific reason (widening CDS spreads, a credit downgrade)
@@ -42,6 +52,19 @@ realized, see lessons.md); ORCL short is the only open position.)_
 
 ## Watchlist
 
+- **TSLA -12.2% (2026-12-07): Tesla and SpaceX ended merger talks** (valuation gap,
+  per SEC filing) — >$150B of market value erased pre-open, giving back most of the
+  prior two weeks' merger-speculation rally. A real, specific catalyst, but already
+  fully captured in the opening gap by the time of this check — no fresh edge to short
+  (not a deteriorating-fundamentals story, just reversion of a speculative premium) or
+  to buy (no exhaustion/oversold-bounce signal, still mid-flush). Passed; would need a
+  failed-bounce or a genuine fundamentals read to revisit.
+- **SHOP +9.9% (2026-12-07): driven by Meta's EU rollout of its Muse AI agent**
+  reviving "agentic commerce" enthusiasm, on top of an already-known strong BFCM
+  ($18.1B GMV, +24% YoY, reported 12-01). Real catalyst, but a sympathy pop on
+  someone else's news layered onto data that's already a week old and already didn't
+  move the stock on its own — chasing it now would be the "real catalyst, no entry"
+  mistake. Passed.
 - **New macro data point (2026-12-04): November payrolls fell -6k (vs +90k expected,
   consensus badly missed, ~78k of downward revisions to Sep/Oct), while the Fed is
   still ~92.5% priced (CME FedWatch) to hike next week.** Weak-labor + still-hawkish-Fed
@@ -60,6 +83,11 @@ realized, see lessons.md); ORCL short is the only open position.)_
   in an existing downtrend, not a fresh failed-rally setup. ORCL (see above) is the
   one name where this specific news maps precisely onto a pre-identified structural
   risk (single-customer backlog concentration), so that's the only short taken.
+  **2026-12-07: complex fell further** (NVDA -6.85%, AMD -6.35%, MU -9.25%, AMAT
+  -4.83%, LRCX -6.1%, INTC -5.78%, SMH -4.83%, QQQ -1.5% vs. SPY -0.71%, IWM -0.61%,
+  DIA +0.04%, HYG flat) — still reads as continuation of the existing downtrend
+  (all names already well below 50d/200d), not a fresh failed-rally setup; still
+  sector/factor-specific (DIA, XLF, XLE, XLP all flat-to-green), not systemic.
 - **New macro catalyst (2026-12-03): NSA urged "immediate" post-quantum cryptography
   migration after Anthropic disclosed its AI found a theoretical attack on
   lattice-based crypto.** Drove PANW +15.6%, CRWD +14.6%, IBM +9.0%, CSCO +8.3% —
