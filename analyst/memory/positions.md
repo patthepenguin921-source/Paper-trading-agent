@@ -1,21 +1,32 @@
 # Open positions: theses and exit plans
 
-_(2026-12-07 AM update. ORCL extended its breakdown to a fresh 3-year low on
-continuing OpenAI-concentration/credit fears; stop trailed down. No new trades. PANW's
-trade is fully closed and graded (+9.54% realized, see lessons.md); ORCL short is the
-only open position.)_
+_(2026-12-07 PM update. ORCL extended its breakdown further intraday to close at
+92.52, a fresh 3-year low, +7.58% unrealized; no size/stop change since the AM trail
+to close-above-103. No new trades — passed on chasing today's NVDA/memory flush with
+FOMC two days out. PANW's trade is fully closed and graded (+9.54% realized, see
+lessons.md); ORCL short is the only open position.)_
 
 ## ORCL — short, re-entry
 - **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
-  ~94.0-94.3 (2026-12-07), +6.1% unrealized.
-- **2026-12-07 update:** stock fell another -3.57% to a fresh 3-year/42-month low
-  (94.27 intraday low 92.27), continuing on the same OpenAI-concentration/credit-risk
+  ~92.55 (2026-12-07 close), +7.58% unrealized.
+- **2026-12-07 update:** stock fell another -3.57% intraday to a fresh 3-year/42-month
+  low (94.27 intraday low 92.27), continuing on the same OpenAI-concentration/credit-risk
   complex, no fresh catalyst needed — thesis still playing out exactly as entered.
   Oracle confirmed its Q2 FY2027 earnings release date as **2026-12-14** (per today's
   company announcement) — the hold-through-earnings decision still needs to be made
   deliberately before then. No size change: already near target, and trimming a
   working short with the thesis still intact and un-invalidated would be cutting a
   winner early, not managing risk.
+- **2026-12-07 PM:** closed the session at 92.52, extending the drop to -5.06% on the
+  day with no new ORCL-specific news beyond the earnings-date announcement already
+  logged this morning. No swing high formed to justify trailing the stop tighter than
+  the ~103 level set this morning — holding it unchanged rather than picking an
+  arbitrary tighter level. Note for next check: FOMC rate decision lands 2026-12-09 —
+  a real two-sided catalyst for the whole beaten-down growth/AI complex (hawkish
+  surprise reinforces the debt-cost bear case; a relief-rally read on a "hike now,
+  pause ahead" statement could squeeze oversold names like ORCL, RSI 29.77). Not
+  acting on it preemptively, but flagging it as event risk before the position's own
+  12-14 earnings decision.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
@@ -52,6 +63,31 @@ only open position.)_
 
 ## Watchlist
 
+- **FOMC rate decision, 2026-12-09:** Fed expected (~92.5% priced per CME, as of
+  12-04) to hike despite a badly-missed November payrolls print (-6k vs +90k
+  expected). A real two-sided catalyst for the entire beaten-down growth/AI complex —
+  avoid initiating new directional bets into it; revisit regime read immediately after.
+- **NVDA -6.88% (2026-12-07): delayed its 10-Q filing** over internal
+  financial-controls concerns and an ongoing review of "controlled-product shipments"
+  (export-control/China-smuggling angle, per DOJ subpoena reported 12-02). A real,
+  specific governance red flag, but already fully priced into today's drop on top of
+  an existing -42.6% 3-month decline (-32.87%/-35.68% vs 50d/200d) — shorting now
+  would be chasing an already-extended flush, not a fresh failed-rally entry. Watch
+  for a failed bounce (playbook D) if the filing delay develops into a restatement or
+  further disclosure.
+- **Memory sector (MU -8.08%, SNDK -11.65%, 2026-12-07): Bernstein downgraded Micron**
+  (outperform→market-perform, PT cut >40% to $760) on a NAND/DRAM price-peak-within-
+  6-12-months call — a specific, numeric, credible sell-side thesis, not just
+  sentiment. SNDK fell harder as a NAND-pure-play with no diversification cushion.
+  Both already down sharply on the news itself (a flush day, not a failed rally) —
+  passed on shorting either today per playbook D's entry discipline. SNDK is outside
+  the core/dossier universe; would need fresh research before sizing. Re-screen both
+  for a failed-bounce short setup, not a chase.
+- **CRWD -8.48% (2026-12-07): sector-wide cybersecurity profit-taking** (reversing
+  last week's NSA/quantum-crypto rally) plus resurfacing Zscaler-deal dilution
+  concerns (deal announced 11-23, not new) — not a fresh company-specific thesis
+  break; Wedbush/Mizuho raised price targets to $300 same day. No action; stays on
+  the existing extension watch alongside PANW/IBM/CSCO.
 - **TSLA -12.2% (2026-12-07): Tesla and SpaceX ended merger talks** (valuation gap,
   per SEC filing) — >$150B of market value erased pre-open, giving back most of the
   prior two weeks' merger-speculation rally. A real, specific catalyst, but already
