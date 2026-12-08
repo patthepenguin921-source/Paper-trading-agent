@@ -1,14 +1,16 @@
 # Open positions: theses and exit plans
 
-_(2026-12-07 PM update. ORCL extended its breakdown further intraday to close at
-92.52, a fresh 3-year low, +7.58% unrealized; no size/stop change since the AM trail
-to close-above-103. No new trades — passed on chasing today's NVDA/memory flush with
-FOMC two days out. PANW's trade is fully closed and graded (+9.54% realized, see
+_(2026-12-08 AM update. ORCL bounced +1.7-2% intraday off Monday's 3-year-low close
+(94.80) to ~96.4, +3.75% unrealized (down from +7.58% Friday) — a mild oversold bounce,
+not a thesis break; still far below the 103 stop. No size/stop change. No new trades —
+FOMC rate decision lands tomorrow 2026-12-09 2pm ET (~92% priced for a 25bp hike per
+multiple sources), a real two-sided catalyst; standing discipline is to avoid new
+directional bets into it. PANW's trade is fully closed and graded (+9.54% realized, see
 lessons.md); ORCL short is the only open position.)_
 
 ## ORCL — short, re-entry
 - **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
-  ~92.55 (2026-12-07 close), +7.58% unrealized.
+  ~96.4 (2026-12-08 intraday), +3.75% unrealized.
 - **2026-12-07 update:** stock fell another -3.57% intraday to a fresh 3-year/42-month
   low (94.27 intraday low 92.27), continuing on the same OpenAI-concentration/credit-risk
   complex, no fresh catalyst needed — thesis still playing out exactly as entered.
@@ -17,7 +19,7 @@ lessons.md); ORCL short is the only open position.)_
   deliberately before then. No size change: already near target, and trimming a
   working short with the thesis still intact and un-invalidated would be cutting a
   winner early, not managing risk.
-- **2026-12-07 PM:** closed the session at 92.52, extending the drop to -5.06% on the
+- **2026-12-07 PM:** closed the session at 94.80, extending the drop to -5.06% on the
   day with no new ORCL-specific news beyond the earnings-date announcement already
   logged this morning. No swing high formed to justify trailing the stop tighter than
   the ~103 level set this morning — holding it unchanged rather than picking an
@@ -27,6 +29,22 @@ lessons.md); ORCL short is the only open position.)_
   pause ahead" statement could squeeze oversold names like ORCL, RSI 29.77). Not
   acting on it preemptively, but flagging it as event risk before the position's own
   12-14 earnings decision.
+- **2026-12-08 AM:** two sell-side notes landed same day, pulling in opposite
+  directions. **RBC cut its target to $100 from $165** (Sector Perform), citing peer
+  multiple compression, execution risk (a September force majeure notice on the
+  Project Jupiter/New Mexico site — old news, not fresh, just newly cited), and
+  lingering questions on OpenAI's positioning. **Citi cut its target to $270 from $330
+  but kept a Buy rating**, citing a *reduction* in funding needs (estimates its revised
+  financing model could cut annual capex needs by $10-40B) now that the $20B capital
+  raise (completed 11-02, already known) is done — a genuine counter-argument to the
+  debt-funded-capex bear case, though Citi's $270 target is so far above the $96 tape
+  that it reads as stale/slow to mark down versus the market's own re-rating, not a
+  fresh bullish signal. Net: nothing here invalidates the thesis (RBC's own $100
+  target is already below current price), but Citi's funding-needs argument is the
+  first credible pushback and worth re-weighing if it's echoed by other desks or if
+  Oracle's own Dec-14 print addresses capex funding directly. No size/stop change —
+  stock is a bounce within the existing downtrend (RSI was 34.73 pre-bounce), nowhere
+  near the 103 stop.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
@@ -63,91 +81,39 @@ lessons.md); ORCL short is the only open position.)_
 
 ## Watchlist
 
-- **FOMC rate decision, 2026-12-09:** Fed expected (~92.5% priced per CME, as of
-  12-04) to hike despite a badly-missed November payrolls print (-6k vs +90k
-  expected). A real two-sided catalyst for the entire beaten-down growth/AI complex —
-  avoid initiating new directional bets into it; revisit regime read immediately after.
-- **NVDA -6.88% (2026-12-07): delayed its 10-Q filing** over internal
-  financial-controls concerns and an ongoing review of "controlled-product shipments"
-  (export-control/China-smuggling angle, per DOJ subpoena reported 12-02). A real,
-  specific governance red flag, but already fully priced into today's drop on top of
-  an existing -42.6% 3-month decline (-32.87%/-35.68% vs 50d/200d) — shorting now
-  would be chasing an already-extended flush, not a fresh failed-rally entry. Watch
-  for a failed bounce (playbook D) if the filing delay develops into a restatement or
-  further disclosure.
-- **Memory sector (MU -8.08%, SNDK -11.65%, 2026-12-07): Bernstein downgraded Micron**
-  (outperform→market-perform, PT cut >40% to $760) on a NAND/DRAM price-peak-within-
-  6-12-months call — a specific, numeric, credible sell-side thesis, not just
-  sentiment. SNDK fell harder as a NAND-pure-play with no diversification cushion.
-  Both already down sharply on the news itself (a flush day, not a failed rally) —
-  passed on shorting either today per playbook D's entry discipline. SNDK is outside
-  the core/dossier universe; would need fresh research before sizing. Re-screen both
-  for a failed-bounce short setup, not a chase.
-- **CRWD -8.48% (2026-12-07): sector-wide cybersecurity profit-taking** (reversing
-  last week's NSA/quantum-crypto rally) plus resurfacing Zscaler-deal dilution
-  concerns (deal announced 11-23, not new) — not a fresh company-specific thesis
-  break; Wedbush/Mizuho raised price targets to $300 same day. No action; stays on
-  the existing extension watch alongside PANW/IBM/CSCO.
-- **TSLA -12.2% (2026-12-07): Tesla and SpaceX ended merger talks** (valuation gap,
-  per SEC filing) — >$150B of market value erased pre-open, giving back most of the
-  prior two weeks' merger-speculation rally. A real, specific catalyst, but already
-  fully captured in the opening gap by the time of this check — no fresh edge to short
-  (not a deteriorating-fundamentals story, just reversion of a speculative premium) or
-  to buy (no exhaustion/oversold-bounce signal, still mid-flush). Passed; would need a
-  failed-bounce or a genuine fundamentals read to revisit.
-- **SHOP +9.9% (2026-12-07): driven by Meta's EU rollout of its Muse AI agent**
-  reviving "agentic commerce" enthusiasm, on top of an already-known strong BFCM
-  ($18.1B GMV, +24% YoY, reported 12-01). Real catalyst, but a sympathy pop on
-  someone else's news layered onto data that's already a week old and already didn't
-  move the stock on its own — chasing it now would be the "real catalyst, no entry"
-  mistake. Passed.
-- **New macro data point (2026-12-04): November payrolls fell -6k (vs +90k expected,
-  consensus badly missed, ~78k of downward revisions to Sep/Oct), while the Fed is
-  still ~92.5% priced (CME FedWatch) to hike next week.** Weak-labor + still-hawkish-Fed
-  is an unusual combination worth tracking, but credit (HYG flat) didn't crack today —
-  no regime change yet, broadened today's selling into cyclicals/DIA/XLI rather than
-  staying purely AI-capex-contained, with defensives (XLP/XLV/XLRE) green. Re-check
-  after the 12-dec FOMC decision.
-- **AI-capex complex selloff (2026-12-04): NVDA -7.65%, AMD -8.59%, AVGO -7.06%,
-  MU -6.3%, LRCX -6.81%, AMAT -6.25%, INTC -6.91%, SMH -5.74%, QQQ -2.1%, vs. SPY
-  -0.99%, IWM +0.19%, HYG flat.** Driven by a WSJ report that OpenAI's revenue has
-  stalled ~20% below its internal Q4 target, reviving AI-capex payoff fears, plus
-  Jensen Huang's Senate testimony on chip export policy adding to the overhang.
-  Sector-specific, not systemic (IWM positive, credit calm) — doesn't qualify as
-  playbook E. Passed on shorting NVDA/AMD/AVGO/MU directly: all already 30-43% off
-  52-week highs with diversified customer bases, and today reads as flush-continuation
-  in an existing downtrend, not a fresh failed-rally setup. ORCL (see above) is the
-  one name where this specific news maps precisely onto a pre-identified structural
-  risk (single-customer backlog concentration), so that's the only short taken.
-  **2026-12-07: complex fell further** (NVDA -6.85%, AMD -6.35%, MU -9.25%, AMAT
-  -4.83%, LRCX -6.1%, INTC -5.78%, SMH -4.83%, QQQ -1.5% vs. SPY -0.71%, IWM -0.61%,
-  DIA +0.04%, HYG flat) — still reads as continuation of the existing downtrend
-  (all names already well below 50d/200d), not a fresh failed-rally setup; still
-  sector/factor-specific (DIA, XLF, XLE, XLP all flat-to-green), not systemic.
-- **New macro catalyst (2026-12-03): NSA urged "immediate" post-quantum cryptography
-  migration after Anthropic disclosed its AI found a theoretical attack on
-  lattice-based crypto.** Drove PANW +15.6%, CRWD +14.6%, IBM +9.0%, CSCO +8.3% —
-  all already fully extended by the next check (PANW RSI 82.4, CRWD RSI 65.2). No
-  entry yet. Re-screen only on a clean pullback to the 50d with RSI 35-45 (playbook
-  B); CSCO (RSI 67.0) is still the one to check first once/if it pulls back. Crypto
-  names (MSTR, IBIT) crashed on the same news — outside core universe, passed.
-- **Regional banks (KRE, RSI 21.6) — still oversold on the United Fidelity Bank
-  failure (CRE/multifamily losses), the largest US bank failure since April 2024.**
-  Sector-specific, not market-wide, so still not a playbook E long. Credit (HYG)
-  still calm — contained CRE problem, not yet systemic. Watch for HYG rolling over
-  (systemic signal) or a specific weak regional bank setting up as a playbook D
-  short (not yet researched).
-- **Software/SaaS (NOW, INTU, ADBE) bounced this week (NOW +1.15%, INTU +2.86%,
-  ADBE +3.21% today) but all remain deep in established downtrends** (NOW -25.6%/
-  -21.3% vs 50d/200d, INTU -9.8%/-17.3%, ADBE -6.2%/-8.1%). CRM also +3.09% today.
-  Watch for a bounce that then fails (reclaims part of the drop, then rolls back
-  over) as the actual playbook D short trigger — not there yet, this reads as a
-  relief bounce inside the downtrend.
+- **FOMC rate decision, 2026-12-09, 2pm ET:** ~92% priced (multiple sources,
+  2026-12-08) for a 25bp hike to 4.00-4.25%, the second hike in three meetings
+  (Sep hike, Oct pause). A real two-sided catalyst for the entire beaten-down
+  growth/AI complex — avoid initiating new directional bets into it; revisit regime
+  read immediately after.
+- **Software/SaaS broad bounce continuing (2026-12-08): INTU +4.97%, NOW +4.25%,
+  IBM +3.53%, CSCO +3.95%, CRM +2.99%, ADBE +2.87%, MSFT +2.93%, SNOW +8.23%** — a
+  second consecutive up day across the complex (vs. 12-07's NOW +1.15%/INTU +2.86%/
+  ADBE +3.21%/CRM +3.09%), all still well below 50d/200d (NOW -25.9%/-22.8%, INTU
+  -7.6%/-14.9%, ADBE -7.4%/-9.5%). INTU's move coincides with an Anthropic/QuickBooks
+  partnership announcement; SNOW's coincides with no fresh same-day news found (its
+  Q3 beat was 12-02/12-03, already old). Reads as a broad oversold relief bounce
+  (possibly pre-FOMC positioning), not yet a failed-bounce-then-rollover (playbook D
+  short trigger) or a clean pullback-to-base (playbook B long trigger) — keep
+  watching for either resolution.
+- **NVDA -6.88% then flat (2026-12-07/08): delayed 10-Q filing** over internal
+  financial-controls concerns and a "controlled-product shipments" review
+  (export-control angle, DOJ subpoena reported 12-02) — real governance flag, but
+  already priced into an existing -41%/3-month decline. Watch for a failed bounce
+  (playbook D) if the filing delay develops into a restatement; no new development
+  since.
+- **Memory sector (MU, SNDK) — Bernstein's NAND/DRAM price-peak downgrade (12-07,
+  PT cut to $760) already fully reflected in the flush day.** Re-screen both for a
+  failed-bounce short, not a chase; SNDK is outside the core/dossier universe.
+- **Regional banks (KRE, RSI ~21) — still oversold on the United Fidelity Bank
+  failure (CRE/multifamily losses).** Sector-specific, credit (HYG) still calm —
+  not systemic. Watch for HYG rolling over, or a specific weak regional bank setting
+  up as a playbook D short (not yet researched).
 - **PANW — not held.** Re-screen as a long only on a pullback to a real base with
-  billings/NGS ARR confirming the beat still stands; RSI 82.4 today, still far too
-  extended.
-- **VRTX/REGN/GILD — still extended or no clean setup.** No new information this run.
-- **SBUX / AAPL / GOOGL — no new information this run.**
+  billings/NGS ARR confirming the beat still stands; RSI 84.3, still far too extended.
+- **CRWD/IBM/CSCO — extended on the 12-03 NSA/quantum-crypto rally**, still no clean
+  pullback-to-50d setup (playbook B) formed yet.
+- **VRTX/REGN/GILD/SBUX/AAPL/GOOGL — no new information, still extended or no setup.**
 - **Managed care (UNH/CVS) — still disqualified** (CMS audit proposal comment
   period through 2027-01-19, UNH star-ratings lawsuit unresolved).
-- **Energy majors (COP/CVX/XOM/OXY) — USO -2.11% today.** Not re-examined in depth.
+- **Energy majors (COP/CVX/XOM/OXY) — not re-examined in depth this run.**
