@@ -1,12 +1,14 @@
 # Open positions: theses and exit plans
 
-_(2026-12-08 AM update. ORCL bounced +1.7-2% intraday off Monday's 3-year-low close
-(94.80) to ~96.4, +3.75% unrealized (down from +7.58% Friday) — a mild oversold bounce,
-not a thesis break; still far below the 103 stop. No size/stop change. No new trades —
-FOMC rate decision lands tomorrow 2026-12-09 2pm ET (~92% priced for a 25bp hike per
-multiple sources), a real two-sided catalyst; standing discipline is to avoid new
-directional bets into it. PANW's trade is fully closed and graded (+9.54% realized, see
-lessons.md); ORCL short is the only open position.)_
+_(2026-12-08 PM update. ORCL held flat into the close (~96.4, +3.73% unrealized),
+still an oversold bounce inside the downtrend, far below the 103 stop. No new
+ORCL-specific news beyond the AM's RBC/Citi notes (already logged, net neutral) and a
+minor OCI partnership item. No new trades — FOMC lands tomorrow 2026-12-09 2pm ET
+(~92% priced for a 25bp hike), a real two-sided catalyst for the whole beaten-down
+growth/AI complex including this position; standing discipline is to avoid new
+directional bets into it and re-derive the regime read immediately after. PANW's trade
+is fully closed and graded (+9.54% realized, see lessons.md); ORCL short is the only
+open position.)_
 
 ## ORCL — short, re-entry
 - **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
@@ -86,16 +88,16 @@ lessons.md); ORCL short is the only open position.)_
   (Sep hike, Oct pause). A real two-sided catalyst for the entire beaten-down
   growth/AI complex — avoid initiating new directional bets into it; revisit regime
   read immediately after.
-- **Software/SaaS broad bounce continuing (2026-12-08): INTU +4.97%, NOW +4.25%,
-  IBM +3.53%, CSCO +3.95%, CRM +2.99%, ADBE +2.87%, MSFT +2.93%, SNOW +8.23%** — a
-  second consecutive up day across the complex (vs. 12-07's NOW +1.15%/INTU +2.86%/
-  ADBE +3.21%/CRM +3.09%), all still well below 50d/200d (NOW -25.9%/-22.8%, INTU
-  -7.6%/-14.9%, ADBE -7.4%/-9.5%). INTU's move coincides with an Anthropic/QuickBooks
-  partnership announcement; SNOW's coincides with no fresh same-day news found (its
-  Q3 beat was 12-02/12-03, already old). Reads as a broad oversold relief bounce
-  (possibly pre-FOMC positioning), not yet a failed-bounce-then-rollover (playbook D
-  short trigger) or a clean pullback-to-base (playbook B long trigger) — keep
-  watching for either resolution.
+- **Software/SaaS broad bounce, now diverging (2026-12-08 PM): IBM +6.29% (RSI 80.9,
+  now +18.2%/+18.1% above its 50d/200d) and CSCO +5.73% (RSI 76.6, +11.4%/+13.1%
+  above its 50d/200d) have run far enough to be extended/overbought, not a pullback
+  setup — third straight up day for the complex. NOW +2.54%, INTU +3.52%, ADBE
+  +2.57%, CRM +1.54%, SNOW +5.49% are still well below their 50d/200d (NOW -26.9%/
+  -23.8%, INTU -8.9%/-16.2%, ADBE -7.8%/-9.8%) — still an open question whether these
+  resolve as a failed bounce (playbook D) or settle into a pullback-to-base (playbook
+  B). Split the IBM/CSCO leaders (now too extended to chase, watch for a
+  failed-rally rollover instead) from the laggards (still watching for a clean
+  setup) going forward.
 - **NVDA -6.88% then flat (2026-12-07/08): delayed 10-Q filing** over internal
   financial-controls concerns and a "controlled-product shipments" review
   (export-control angle, DOJ subpoena reported 12-02) — real governance flag, but
@@ -111,8 +113,8 @@ lessons.md); ORCL short is the only open position.)_
   up as a playbook D short (not yet researched).
 - **PANW — not held.** Re-screen as a long only on a pullback to a real base with
   billings/NGS ARR confirming the beat still stands; RSI 84.3, still far too extended.
-- **CRWD/IBM/CSCO — extended on the 12-03 NSA/quantum-crypto rally**, still no clean
-  pullback-to-50d setup (playbook B) formed yet.
+- **CRWD — extended on the 12-03 NSA/quantum-crypto rally**, still no clean
+  pullback-to-50d setup (playbook B) formed yet (IBM/CSCO split out above).
 - **VRTX/REGN/GILD/SBUX/AAPL/GOOGL — no new information, still extended or no setup.**
 - **Managed care (UNH/CVS) — still disqualified** (CMS audit proposal comment
   period through 2027-01-19, UNH star-ratings lawsuit unresolved).
