@@ -1,10 +1,14 @@
 # Open positions: theses and exit plans
 
-_(2026-12-08 PM update. ORCL held flat into the close (~96.4, +3.73% unrealized),
-still an oversold bounce inside the downtrend, far below the 103 stop. No new
-ORCL-specific news beyond the AM's RBC/Citi notes (already logged, net neutral) and a
-minor OCI partnership item. No new trades — FOMC lands tomorrow 2026-12-09 2pm ET
-(~92% priced for a 25bp hike), a real two-sided catalyst for the whole beaten-down
+_(2026-12-09 AM update, pre-FOMC. ORCL bounced further to ~99.9 (+2.8% today on top of
++2.3% yesterday), unrealized gain down to near flat from +7.58% at Monday's close.
+Confirmed via search this is an oversold technical bounce (RSI ~29 pre-bounce) plus
+earnings-anticipation buying (12-14 print), not a fundamental reversal: Truist's new
+Buy ($150 PT) leans on the same long-duration 6GW-buildout bull case that's always
+existed; Oppenheimer ($275→$225) and Morgan Stanley ($210→$180) both cut targets
+today despite keeping their ratings — target direction across the desk is still
+down. Stop (close above ~103) unbreached, ~3% away. No new trades — FOMC lands
+today 2026-12-09 2pm ET, a real two-sided catalyst for the whole beaten-down
 growth/AI complex including this position; standing discipline is to avoid new
 directional bets into it and re-derive the regime read immediately after. PANW's trade
 is fully closed and graded (+9.54% realized, see lessons.md); ORCL short is the only
@@ -12,7 +16,8 @@ open position.)_
 
 ## ORCL — short, re-entry
 - **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
-  ~96.4 (2026-12-08 intraday), +3.75% unrealized.
+  ~99.9 (2026-12-09 AM intraday), near flat (+0.2%) unrealized, down from +7.58% peak
+  (12-07 close) on the oversold bounce described above.
 - **2026-12-07 update:** stock fell another -3.57% intraday to a fresh 3-year/42-month
   low (94.27 intraday low 92.27), continuing on the same OpenAI-concentration/credit-risk
   complex, no fresh catalyst needed — thesis still playing out exactly as entered.
@@ -47,6 +52,20 @@ open position.)_
   Oracle's own Dec-14 print addresses capex funding directly. No size/stop change —
   stock is a bounce within the existing downtrend (RSI was 34.73 pre-bounce), nowhere
   near the 103 stop.
+- **2026-12-09 AM:** bounce extended a third session, +2.8% to ~99.9 (briefly testing
+  back above the 99.34 level that marked the 11-25 low of the broken range, though not
+  a close above it and still well below the 103 stop). Drivers confirmed via search:
+  Truist initiated Buy ($150 PT) on the long-duration 6GW data-center buildout thesis —
+  the same bull case that's existed throughout, not new information; Oppenheimer cut
+  its target to $225 from $275 and Morgan Stanley cut to $180 from $210, both keeping
+  their Outperform/constructive ratings. Net read: every desk except the brand-new
+  Truist initiation is still cutting targets, just not downgrading ratings outright —
+  rating labels look more bullish than the target trend actually is. RSI was ~29 before
+  the bounce, and the stock sits 5 days ahead of its 12-14 earnings print — reads as an
+  oversold/pre-earnings technical bounce, not a fundamental reversal. No size/stop
+  change; thesis (OpenAI concentration vs. debt, record CDS/yields, surviving
+  bondholder suit) untouched. FOMC lands today 2pm ET — re-check this position
+  specifically once the decision and press conference are out.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
@@ -83,11 +102,16 @@ open position.)_
 
 ## Watchlist
 
-- **FOMC rate decision, 2026-12-09, 2pm ET:** ~92% priced (multiple sources,
-  2026-12-08) for a 25bp hike to 4.00-4.25%, the second hike in three meetings
-  (Sep hike, Oct pause). A real two-sided catalyst for the entire beaten-down
-  growth/AI complex — avoid initiating new directional bets into it; revisit regime
-  read immediately after.
+- **FOMC rate decision, TODAY 2026-12-09, 2pm ET, press conference 2:30pm:** ~92%
+  priced (as of 2026-12-08) for a 25bp hike to 4.00-4.25%, the second hike in three
+  meetings (Sep hike, Oct pause). A real two-sided catalyst for the entire beaten-down
+  growth/AI complex — avoided initiating new directional bets into it this AM; revisit
+  the full regime read (credit, breadth, QQQ/IWM, ORCL specifically) this PM once the
+  decision and press conference are out, don't assume the AM's risk-on drift holds.
+- **MU +8.1% today (2026-12-09), on top of an -8% flush on the 12-07 Bernstein
+  downgrade** — a sharp round-trip in 2 sessions, part of the broader pre-FOMC
+  oversold-bounce complex (SMH +1.68%, NVDA +1.69% same day). Not yet researched as a
+  standalone setup; watch whether it holds or round-trips back down.
 - **Software/SaaS broad bounce, now diverging (2026-12-08 PM): IBM +6.29% (RSI 80.9,
   now +18.2%/+18.1% above its 50d/200d) and CSCO +5.73% (RSI 76.6, +11.4%/+13.1%
   above its 50d/200d) have run far enough to be extended/overbought, not a pullback

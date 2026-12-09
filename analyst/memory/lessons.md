@@ -143,3 +143,12 @@ gain**, the account's second clear win. One new trade opened: ORCL short re-entr
   separately.** Standing discipline; applied this week to both PANW's win (process was
   right, not just lucky) and the open ORCL2 position (confirmed by unusually strong
   multi-domain evidence, but outcome still unknown).
+- **When several analyst notes land the same day, check target direction, not just
+  the rating label — ratings are sticky (firms avoid flipping Buy/Outperform to a
+  downgrade) while targets move continuously, so a cluster of "kept Outperform, cut
+  target" notes reads bearish even though every headline says a bullish rating.**
+  Seen 2026-12-09 on ORCL: Oppenheimer ($275→$225) and Morgan Stanley ($210→$180) both
+  cut targets while keeping constructive ratings, and only a single new initiation
+  (Truist, Buy $150, on the same long-standing bull case) was a genuinely fresh bullish
+  view — net sell-side direction was still down even as the stock bounced on "multiple
+  Buy-ish headlines."
