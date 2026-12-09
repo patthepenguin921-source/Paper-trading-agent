@@ -1,18 +1,21 @@
 # Open positions: theses and exit plans
 
-_(2026-12-09 AM update, pre-FOMC. ORCL bounced further to ~99.9 (+2.8% today on top of
-+2.3% yesterday), unrealized gain down to near flat from +7.58% at Monday's close.
-Confirmed via search this is an oversold technical bounce (RSI ~29 pre-bounce) plus
-earnings-anticipation buying (12-14 print), not a fundamental reversal: Truist's new
-Buy ($150 PT) leans on the same long-duration 6GW-buildout bull case that's always
-existed; Oppenheimer ($275→$225) and Morgan Stanley ($210→$180) both cut targets
-today despite keeping their ratings — target direction across the desk is still
-down. Stop (close above ~103) unbreached, ~3% away. No new trades — FOMC lands
-today 2026-12-09 2pm ET, a real two-sided catalyst for the whole beaten-down
-growth/AI complex including this position; standing discipline is to avoid new
-directional bets into it and re-derive the regime read immediately after. PANW's trade
-is fully closed and graded (+9.54% realized, see lessons.md); ORCL short is the only
-open position.)_
+_(2026-12-09 PM update, post-FOMC. Fed hiked 25bp as fully expected (12-0 vote, to
+4.00-4.25%), but the 2027 dot plot was a genuine hawkish surprise (median rose to
+4.6% from a flat path in September, 17 of 18 officials now seeing hikes next year).
+Equities sold off into the close on it (SPY/QQQ/DIA -0.5% to -0.8%+ intraday,
+worsening through the afternoon); credit stayed calm (HYG flat) and TLT actually
+rallied +1.17% — a growth-scare bull-flattening read, not the textbook
+hawkish-Fed-sells-bonds reaction, flagged as atypical rather than assumed as a
+pattern. ORCL itself bounced +1.17% today against the falling tape, still ~98.35,
+consistent with the oversold/pre-earnings technical bounce already diagnosed this
+morning — not a reaction to its own news. The hawkish dot plot (higher-for-longer
+financing costs) is incremental macro confirmation of the debt-funded-capex bear
+case, not a fresh trigger; no size/stop change. Passed on chasing the broad
+Fed-driven selloff into other extended software/growth names (CRM, ADBE, NOW all
+down hard today) — same single macro catalyst hitting a correlated basket, not a
+matched single-name trigger. PANW's trade is fully closed and graded (+9.54%
+realized, see lessons.md); ORCL short is the only open position.)_
 
 ## ORCL — short, re-entry
 - **Entry:** 2026-12-04 AM, ~100.13-100.33, ~4.7% of equity. Confidence 0.63. Currently
@@ -66,6 +69,15 @@ open position.)_
   change; thesis (OpenAI concentration vs. debt, record CDS/yields, surviving
   bondholder suit) untouched. FOMC lands today 2pm ET — re-check this position
   specifically once the decision and press conference are out.
+- **2026-12-09 PM:** FOMC confirmed: 25bp hike (fully priced) but 2027 dot plot median
+  jumped to 4.6% from a flat path in September — a genuine hawkish surprise that sent
+  equities lower into the close while ORCL itself held up, +1.17% to ~98.35, still
+  comfortably below the 103 stop and the 99.34 range low. Higher-for-longer rates are
+  incremental confirmation of the debt-funded-capex bear case (raises Oracle's own
+  financing costs further) but not a fresh, actionable trigger — no size/stop change.
+  Credit stayed calm (HYG flat) through the equity selloff, consistent with this being
+  a valuation/rate re-rating, not a credit event. Earnings 12-14 hold-through decision
+  still deferred to a dedicated check closer to the date.
 - **Thesis [D — broken story short]:** Oracle's bull case rests on ~$664B RPO/backlog,
   about 45% of it the $300B OpenAI cloud contract, against $125B+ debt — exactly the
   structural bear case in my own dossier (debt-funded capex binge concentrated on a
@@ -102,12 +114,14 @@ open position.)_
 
 ## Watchlist
 
-- **FOMC rate decision, TODAY 2026-12-09, 2pm ET, press conference 2:30pm:** ~92%
-  priced (as of 2026-12-08) for a 25bp hike to 4.00-4.25%, the second hike in three
-  meetings (Sep hike, Oct pause). A real two-sided catalyst for the entire beaten-down
-  growth/AI complex — avoided initiating new directional bets into it this AM; revisit
-  the full regime read (credit, breadth, QQQ/IWM, ORCL specifically) this PM once the
-  decision and press conference are out, don't assume the AM's risk-on drift holds.
+- **FOMC decided 2026-12-09: 25bp hike to 4.00-4.25% (12-0, fully priced), but the
+  2027 dot plot was a hawkish surprise** (median 4.6%, up from a flat path in
+  September; 17/18 officials now see hikes next year). Equities sold off into the
+  close (SPY/QQQ/DIA -0.5% to -0.8%+) on the dot plot, not the hike itself; credit
+  (HYG) stayed flat/calm. TLT rallied +1.17% despite the hawkish surprise — a
+  growth-scare bull-flattening read, atypical enough to re-derive rather than assume
+  next time. Re-derive the full regime read (breadth, QQQ/IWM, credit) next run before
+  assuming today's risk-off continues or fades.
 - **MU +8.1% today (2026-12-09), on top of an -8% flush on the 12-07 Bernstein
   downgrade** — a sharp round-trip in 2 sessions, part of the broader pre-FOMC
   oversold-bounce complex (SMH +1.68%, NVDA +1.69% same day). Not yet researched as a
