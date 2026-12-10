@@ -27,7 +27,11 @@ holds just one position; cash is the rest.)_
   extends further on an unexplained single day, trim into strength per plan rather
   than assuming "more good news" without checking the driver.
 
+**2026-12-10 PM check:** SPY -2.6%, SMH -4.2% but AVGO +2.8% (325.23, -3.7% vs entry). Gap low ~316-318 intact. Hold.
+
 ## Watchlist
+
+- **Regime 2026-12-10 PM: broad flush (SPY -2.6%, below 50d and 200d), HYG calm.** Leans correction. Look for playbook E entries after an exhaustion day; no entry today.
 
 - **ORCL — closed short, not held.** Covered 2026-12-10 ahead of the 2026-12-14
   earnings print (options imply ~15% move) per the pre-written time-exit default.
