@@ -152,3 +152,33 @@ gain**, the account's second clear win. One new trade opened: ORCL short re-entr
   (Truist, Buy $150, on the same long-standing bull case) was a genuinely fresh bullish
   view — net sell-side direction was still down even as the stock bounced on "multiple
   Buy-ish headlines."
+- **ORCL2 is now closed: covered 2026-12-10 ~102.3, a realized loss of roughly -2%
+  on a short entered 12-04 ~100.13-100.33 (playbook D, confidence 0.63), after
+  peaking at +7.58% unrealized on 12-07's close.** The cover was a deliberate
+  pre-earnings time exit (12-14 print, ~15% implied move), not a stop-out — the
+  stock touched $103.845 intraday the same day (above the 103 stop) but never
+  closed through it — and not a thesis break: CDS (~384-393bps) and bond yields
+  (8.47-8.9%) were still at their 12-04 record levels with no fresh deterioration or
+  healing either way. Playbook D is now 1-for-2 by P/L (ORCL1 +6.77% win, ORCL2 -2%
+  loss) though both trades were correctly reasoned entries/exits on their own terms —
+  grade the process, which held up, separately from this trade's small loss.
+- **A stock falling to a fresh multi-year/round-number low is a magnet for
+  value-oriented buyers even with zero change in the underlying thesis — don't treat
+  "no unexplained pop" as license to skip profit-taking near such a level.** ORCL's
+  92.27 intraday low (12-07, a 3-year/42-month low) was explicitly cited by press
+  coverage as the trigger that drew in bounce-buyers over the next three sessions
+  (+12.5% off the low), on top of two genuinely fresh bullish analyst calls
+  (Truist, Guggenheim) timed into the 12-14 earnings date. The decision not to trim
+  at the 12-07 peak was reasoned correctly at the time (thesis still playing out,
+  no unexplained anomaly the way PANW's pops were) — but the round-number-low
+  pattern is distinct from the "unexplained single-day pop" trigger already in this
+  file, and worth weighing on its own next time a position nears a multi-year
+  extreme, even absent an unexplained-pop trigger.
+- **When a written stop is close-based ("close above X, no renegotiating") and price
+  only breaches it intraday, don't let that breach alone force the decision — but if
+  a separate, pre-planned reason (a binary earnings date, a time exit) is also live
+  at the same moment, act on that reason directly rather than waiting to see if the
+  stop confirms on the close.** Conflating "the stop got tested" with "it's time to
+  exit" would have meant either an arbitrary intraday reaction or an arbitrary wait;
+  framing the 2026-12-10 ORCL cover explicitly as the pre-planned time exit (not a
+  stop-loss call) kept the two questions separate.
