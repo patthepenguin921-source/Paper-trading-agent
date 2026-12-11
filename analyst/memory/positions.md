@@ -31,6 +31,8 @@ holds just one position; cash is the rest.)_
 
 **2026-12-11 AM check:** AVGO 332.3-332.7 (+3.1% today, -1.6% vs entry), gap low ~316-318 intact, relative strength vs SPY (-0.2%) and SMH (flat) continues. News: raised AI guide and $20B buyback already known. Hold, no add.
 
+**2026-12-11 PM check:** AVGO 350.4 (+3.8% vs entry, +8.6% today on a broad semis/tech rebound: SMH +3.7%, META +5%). Gap low intact. Hold; trail the 20d. Consider trimming only if it extends further with no driver.
+
 ## Watchlist
 
 - **Regime 2026-12-10 PM: broad flush (SPY -2.6%, below 50d and 200d), HYG calm.** Leans correction. Look for playbook E entries after an exhaustion day; no entry today.
