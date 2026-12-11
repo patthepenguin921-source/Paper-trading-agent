@@ -29,6 +29,8 @@ holds just one position; cash is the rest.)_
 
 **2026-12-10 PM check:** SPY -2.6%, SMH -4.2% but AVGO +2.8% (325.23, -3.7% vs entry). Gap low ~316-318 intact. Hold.
 
+**2026-12-11 AM check:** AVGO 332.3-332.7 (+3.1% today, -1.6% vs entry), gap low ~316-318 intact, relative strength vs SPY (-0.2%) and SMH (flat) continues. News: raised AI guide and $20B buyback already known. Hold, no add.
+
 ## Watchlist
 
 - **Regime 2026-12-10 PM: broad flush (SPY -2.6%, below 50d and 200d), HYG calm.** Leans correction. Look for playbook E entries after an exhaustion day; no entry today.
