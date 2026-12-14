@@ -5,7 +5,7 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66, 1.4885 sh (~5% of equity). Confidence 0.62 (see lessons: scores
   are too clustered, treat as roughly 0.55-0.6).
-- **Now (12-14 AM):** 361.26 (+7.0%); +3% today vs SMH +0.9%, RSI 66. Hold, no change.
+- **Now (12-14 PM):** 354.16 (+4.9%); +1% today vs SMH -0.9%, RSI 65. Hold, no change.
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B, +245% YoY; Q1 AI guide $26B; FY27 AI
   outlook +$10B; $20B buyback; dividend hike). Gap held; relative strength vs SPY and SMH on
   12-10 and 12-11.
