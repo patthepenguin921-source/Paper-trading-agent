@@ -5,7 +5,7 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66, 1.4885 sh (~5% of equity). Confidence 0.62 (see lessons: scores
   are too clustered, treat as roughly 0.55-0.6).
-- **Now (12-14 PM):** 354.16 (+4.9%); +1% today vs SMH -0.9%, RSI 65. Hold, no change.
+- **Now (12-15 AM):** 353.34 (+4.6%); +1.5% today on a flat SMH, RSI 70. Hold, no change.
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B, +245% YoY; Q1 AI guide $26B; FY27 AI
   outlook +$10B; $20B buyback; dividend hike). Gap held; relative strength vs SPY and SMH on
   12-10 and 12-11.
@@ -16,7 +16,9 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 - **Risk note:** semis are the epicenter of the drawdown (NVDA -47% off high, SMH -36%); the AVGO
   bounce could be sector-beta that unwinds. Re-check against SMH each run.
 
-## Watchlist for Monday 2026-12-14 (research, not pre-approved trades)
+## Update 12-15: ORCL printed and gapped +8.35% to 106.79. I found no post-print details yet. Look for the actual guidance/RPO/capex first. The gap is not a long entry without a verified beat. Treat a fade back below ~100 as the [D] trigger.
+
+## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
   re-entry [D] only on a failed rally/breakdown below 92.27 area with credit confirming. A big
