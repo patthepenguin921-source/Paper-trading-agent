@@ -18,6 +18,8 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-15: ORCL printed and gapped +8.35% to 106.79. I found no post-print details yet. Look for the actual guidance/RPO/capex first. The gap is not a long entry without a verified beat. Treat a fade back below ~100 as the [D] trigger.
 
+## Update 12-15 PM: AVGO 355.56 (+5.3%), thesis intact, hold. ORCL 108.92 (+10.5%), post-print details still unverified. Passed again. Trigger: [D] short only if it fades below ~100.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
