@@ -20,6 +20,8 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-15 PM: AVGO 355.56 (+5.3%), thesis intact, hold. ORCL 108.92 (+10.5%), post-print details still unverified. Passed again. Trigger: [D] short only if it fades below ~100.
 
+## Update 12-16 AM: AVGO 358.35 (+6.1%), RSI 71, +2.4% against SMH +3.9%, so it's sector beta. Hold. ORCL 112, passed ([D] trigger unmet).
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
