@@ -22,6 +22,8 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-16 AM: AVGO 358.35 (+6.1%), RSI 71, +2.4% against SMH +3.9%, so it's sector beta. Hold. ORCL 112, passed ([D] trigger unmet).
 
+## Update 12-16 PM: AVGO 361.01 (+6.9%), +3.2% vs SMH +5.1%: sector beta, hold. No trades. V is range-bound, not a [B]. ORCL 110, passed.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
