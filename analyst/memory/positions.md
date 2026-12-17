@@ -26,6 +26,8 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-17 AM: AVGO 382.38 (+13.25%), RSI 74, +14.5% vs 50d; +6.3% vs SMH +5.6% = sector beta (SpaceX chip report denied, not a driver). Hold. Stop trail raised: 2+ closes below ~345 (was gap low ~317), locking in roughly +2%. Trim 1/3 if RSI >78 or it outruns SMH on no news. ORCL 118.75, still no [D] trigger.
 
+## Update 12-17 PM: AVGO 384.81 (+14%), +6.9% vs SMH +7.5% on a SPY +3% squeeze day. Sector beta, hold, stop trail unchanged (~345). No trades. ORCL 120.79, no [D] trigger. Everything else is extended or oversold, so I passed.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
