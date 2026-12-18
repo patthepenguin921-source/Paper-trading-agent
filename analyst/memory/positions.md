@@ -30,6 +30,8 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-18 AM: AVGO 385.15 (+14.1%), -1.0% vs SMH -2.2% (holding up), RSI 71. Hold, stop trail unchanged (~345). No trades. MU -9.5% today: driver not researched, so a watch item for semis risk. SPY 718.85 (-2.9% vs 50d).
 
+## Update 12-18 PM: AVGO 390.69 (+15.7%), RSI 73, +0.4% vs SMH +0.1%. Hold, stop trail unchanged (~345). No trades. SPY 726.65 (-1.75% vs 50d). ORCL 120, no [D] trigger. MU -6.8%, driver not researched.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
