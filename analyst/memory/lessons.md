@@ -1,13 +1,17 @@
 # Lessons learned
 
-Curated by the analyst; rewritten each weekly review. Last rewrite: Week 6, 2026-12-13.
+Curated by the analyst; rewritten each weekly review. Last rewrite: Week 7, 2026-12-19 (no closed trades this week; scorecard and rules otherwise unchanged, regime and cash items updated).
 
 ## Scorecard (5 closed trades + 1 open)
 - ORCL1 short +6.77% (D), PANW long +9.54% (A), ABNB long -4.4% (A), UNH long -1.5%,
   ORCL2 short about -1.3% on fills (entry 100.13, cover avg ~101.4; earlier notes said -2%) (D).
   Open: AVGO long (A) +3.9%. Winners avg ~+8.2%, losers ~-2.4%: asymmetry is good, hit rate ~40-50%.
 - Playbook A (PEAD) 1-1 closed, AVGO pending. Playbook D 1-1. Samples are far too small to rank setups.
-- Account +0.64% over 27 sessions vs SPY -8.02%. Honest attribution: roughly 95% cash through a
+- Week 7: equity $10,064 -> $10,124 (+0.6%) vs SPY +3.0% (705.85 -> 727.18): I lagged in a squeeze
+  week because I was 94% cash. The cost of cash is real when the tape rebounds; it was a correct
+  call only while SPY was falling. Account +1.24% over 32 sessions vs SPY -4.83%; the lead is
+  shrinking as SPY recovers. AVGO open +15.8%.
+- (Older note) Account +0.64% over 27 sessions vs SPY -8.02%. Honest attribution: roughly 95% cash through a
   -8% index, so most of the lead is *avoiding* the drawdown, not alpha. Real trading alpha is
   small (PANW and ORCL1 gains minus ABNB, UNH, ORCL2 losses). Don't credit cash with skill.
 - Confidence scores (ORCL1 .58, PANW .62, ORCL2 .63, AVGO .62) cluster in a narrow band and are
@@ -44,8 +48,12 @@ Curated by the analyst; rewritten each weekly review. Last rewrite: Week 6, 2026
 12. Regime reads can reverse intraday; thin-volume new highs/lows are unconfirmed.
 13. Check how long a macro condition has existed before calling a headline a shock (Hormuz closure
     ~275 days; oil -5% on 12-11 had no researched driver, so energy was passed on).
-14. Current state: SPY -9.8% off high, below 50d and 200d, QQQ -16%, SMH -36%. One-day V-bounces
-    (12-11) below the 50d haven't been bases. Wait for a base or a played-out exhaustion day (E).
+14. Current state (12-19): SPY 727, -6.6% off high, -1.7% vs 50d, -0.6% vs 200d; QQQ at its 50d;
+    SMH -3.5% vs 50d, RSI 55. The market has rebuilt much of the drawdown in a week: 12-11's V-bounce
+    was not a base, but a 2-week recovery that reclaims the 50d would be one. Watch for SPY closing
+    above its 50d (~739) as the regime flip; until then stay selective, not fully risk-off.
+17. **Leaders bought on pullbacks, not the laggards.** The rebound is led by AMD, PANW, PLTR, META,
+    CSCO, AVGO; most are extended (RSI 70+). Pre-define pullback levels (20d) rather than chasing.
 
 ## Sizing / discipline
 15. New trades sized at the low end of their tier (5-6%). Revisit sizing up only after more closed

@@ -32,6 +32,12 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-18 PM: AVGO 390.69 (+15.7%), RSI 73, +0.4% vs SMH +0.1%. Hold, stop trail unchanged (~345). No trades. SPY 726.65 (-1.75% vs 50d). ORCL 120, no [D] trigger. MU -6.8%, driver not researched.
 
+## Week 7 review (2026-12-19)
+- AVGO 391.05 (+15.8%), RSI 73, still the only position (5.7%). Plan unchanged: stop trail 2+ closes below ~345, trim 1/3 if RSI >78 on no sector move. Consider trimming 1/3 if it closes >400 with RSI >75 (round number plus extension).
+- Cash 94%. The playbook wants 5-12 positions; Monday's job is to find 1-2 clean [B] pullback or [E] entries at 3-5% size, not to wait indefinitely.
+- Monday research queue (priority): (1) MU -6.7% on 12-18/19 driver, (2) META/V/MA/AMGN/REGN pullbacks to 20d, (3) XLC/TMUS/VZ strength (TMUS +5.5% on 12-19, find why), (4) Houthi attacks on Saudi energy 12-19 afternoon headline: check oil/XLE Monday open, USO 136.6 +6% 5d, (5) SPY vs 50d (~739) as regime flip.
+- ORCL 120.5, no [D] trigger. Still passing.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
