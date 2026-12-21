@@ -40,7 +40,18 @@ _(Week 6 review, 2026-12-13. One position: AVGO. Cash ~95% of $10,064 equity.)_
 
 ## Update 12-21 AM: AVGO 394.1 (+16.7%), RSI 70, holding up vs SMH -2%. Hold, stop trail ~345, trim 1/3 if it closes >400 with RSI >75. No trades. LLY pullback passed (no exhaustion yet; trigger: reclaim ~1330 or an up/inside day after a high-volume low).
 
+## Update 12-21 PM: AVGO 393.7, hold. FT report (12-20, unconfirmed): Broadcom to backstop most of OpenAI's Jalapeño chip financing (tens of billions). This is counterparty concentration risk (lesson 5). Trim 1/2 if the company confirms large exposure and AVGO lags SMH by >5%, or credit on AVGO visibly widens. Stop trail ~345 unchanged.
+
+## V: long [B, pullback in a leader]
+- **Entry:** 2026-12-21 PM, ~432, 5% of equity (order submitted; confirm fill next run). Confidence 0.55.
+- **Thesis:** strong relative strength (+20% 3m vs SPY -5%), held the ~50d on 12-15/16 (low 412.56) and recovered. Low vol (~20%), not correlated with the AVGO/semis bet.
+- **Invalidation/stop:** daily close below 412.
+- **Target:** 465; reassess at 441.5 prior high. R:R only about 1.7:1.
+- **Time/earnings:** review mid-January; decide on the late-January print beforehand (verify date).
+- **Risk:** $38bn swipe-fee settlement not finally approved; UK merchant claims.
+
 ## Watchlist (from 2026-12-14; research, not pre-approved trades)
+- **12-21: AMZN** 268.6, [C] trigger is a close above 275 on volume. **LLY** [B/E] trigger: up/inside day after high-volume low, or reclaim ~1330.
 - **ORCL earnings 12-14 after close.** Flat on purpose. After the print, check: guidance, RPO/OpenAI
   concentration commentary, capex/debt, CDS (~384-393bps) and bond yields (8.5-8.9%). Short
   re-entry [D] only on a failed rally/breakdown below 92.27 area with credit confirming. A big
