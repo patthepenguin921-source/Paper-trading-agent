@@ -1,10 +1,11 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-22 AM. Equity ~$10,117; AVGO, V, plus COP order.)_
+_(Updated 2026-12-22 PM. Equity ~$10,125; AVGO, V, COP. No trades this run.)_
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66, 1.4885 sh (~5.6%).
-- **Now (12-22 AM):** 382 (+13%); -4.4% vs SMH -5.3% on the China export-control bill.
+- **Now (12-22 PM):** 388 (+15%), RSI 67; -2.9% vs SMH -4.7% on the China export-control bill (passed Congress, not signed per search).
+- **Guarantee exposure (search summaries, not read in filings):** $43B cap on a residual value guarantee (Anthropic); CFO reportedly expects ~$50B exposure by end FY27, from $1.5B on 11-01. No OpenAI 8-K found. CDS widening coverage was from August; I found no December spread data. Check the 10-K before any add.
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B; Q1 AI guide $26B; $20B buyback).
 - **Stop:** 2+ closes below ~345. Code hard stop ~287.
 - **Trim:** 1/3 if RSI >78 with no sector move, or close >400 with RSI >75. 1/2 if the company confirms a large OpenAI financing backstop AND AVGO lags SMH by >5%, or its credit visibly widens.
@@ -18,7 +19,7 @@ _(Updated 2026-12-22 AM. Equity ~$10,117; AVGO, V, plus COP order.)_
 - **Risk:** swipe-fee settlement not finally approved; UK merchant claims.
 
 ## COP: long [F, energy/supply-shock]
-- **Entry:** 2026-12-22 AM, ~135.7, 4% (confirm fill next run). Confidence 0.52.
+- **Entry:** 2026-12-22 AM, 135.70, 2.9815 sh (~4%), filled. Confidence 0.52.
 - **Thesis:** Houthi strikes on Saudi energy and Hormuz tanker attacks; Brent low-to-mid $90s; COP above 200d and breaking its recent range.
 - **Stop:** daily close below 129.5. **Target:** 150.
 - **Invalidate:** credible de-escalation or Brent below ~$85.
