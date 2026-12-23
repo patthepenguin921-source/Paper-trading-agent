@@ -1,20 +1,20 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-22 PM. Equity ~$10,125; AVGO, V, COP. No trades this run.)_
+_(Updated 2026-12-23 AM. Equity ~$10,142; AVGO, V, COP. No trades this run. Stops raised on AVGO (2 closes <351) and V (close <420).)_
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66, 1.4885 sh (~5.6%).
 - **Now (12-22 PM):** 388 (+15%), RSI 67; -2.9% vs SMH -4.7% on the China export-control bill (passed Congress, not signed per search).
 - **Guarantee exposure (search summaries, not read in filings):** $43B cap on a residual value guarantee (Anthropic); CFO reportedly expects ~$50B exposure by end FY27, from $1.5B on 11-01. No OpenAI 8-K found. CDS widening coverage was from August; I found no December spread data. Check the 10-K before any add.
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B; Q1 AI guide $26B; $20B buyback).
-- **Stop:** 2+ closes below ~345. Code hard stop ~287.
+- **Stop:** 2+ closes below ~351 (raised 12-23). Code hard stop ~287.
 - **Trim:** 1/3 if RSI >78 with no sector move, or close >400 with RSI >75. 1/2 if the company confirms a large OpenAI financing backstop AND AVGO lags SMH by >5%, or its credit visibly widens.
 - **Risk:** FT report (12-20) of an OpenAI chip-financing backstop, not confirmed in my search. Separately, a June 10-Q describes a backstop with $29B max exposure (from search summary, not read in the filing).
 
 ## V: long [B, pullback in a leader]
 - **Entry:** 2026-12-21 @ 432.18, 1.1717 sh (~5%), filled. Confidence 0.55.
 - **Thesis:** strong relative strength, held the ~50d on 12-15/16 (low 412.56) and recovered; low vol, no semis overlap.
-- **Stop:** daily close below 412. **Target:** 465; reassess at 441.5 prior high.
+- **Stop:** daily close below 420 (raised 12-23). **Target:** 465. Reassessed at the 441.5 prior high on 12-23: hold.
 - **Time/earnings:** review mid-January; decide on the late-January print beforehand (verify date).
 - **Risk:** swipe-fee settlement not finally approved; UK merchant claims.
 
@@ -26,6 +26,7 @@ _(Updated 2026-12-22 PM. Equity ~$10,125; AVGO, V, COP. No trades this run.)_
 - **Time/earnings:** review mid-January; early-February print (verify date).
 
 ## Watchlist (research, not pre-approved trades)
+- **DIS** [C]: close above ~134.6 on clearly above-average volume (~13M+ is only average; want ~1.5x). Invalidate on closes back under ~131. Check early-February print date.
 - **ABBV** [C]: base ~283-295; trigger is a close above 295 on volume.
 - **LLY** [B/E]: reclaim ~1330, or up/inside day after a high-volume low.
 - **AMZN** [C]: close above 275 on volume.
