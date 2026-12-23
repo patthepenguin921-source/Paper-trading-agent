@@ -1,6 +1,13 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-23 AM. Equity ~$10,142; AVGO, V, COP. No trades this run. Stops raised on AVGO (2 closes <351) and V (close <420).)_
+_(Updated 2026-12-23 PM. Equity ~$10,141; AVGO, V, COP, LLY. Bought LLY 5%.)_
+
+## LLY: long [B, pullback in a leader]
+- **Entry:** 2026-12-23 PM, ~1332 (order sent, ~5%; confirm fill). Confidence 0.55.
+- **Thesis:** ~15% above 200d; high-volume low 12-18 (1285), inside day 12-21, back above 1330. Q3 revenue +39% and guide raised; $30B buyback (per search).
+- **Stop:** daily close below 1290. **Target:** 1440.
+- **Weak points:** still below 50d; thin holiday volume; bought on an intraday reclaim.
+- **Time/earnings:** review mid-January; early-February print (verify date).
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66, 1.4885 sh (~5.6%).
@@ -28,7 +35,6 @@ _(Updated 2026-12-23 AM. Equity ~$10,142; AVGO, V, COP. No trades this run. Stop
 ## Watchlist (research, not pre-approved trades)
 - **DIS** [C]: close above ~134.6 on clearly above-average volume (~13M+ is only average; want ~1.5x). Invalidate on closes back under ~131. Check early-February print date.
 - **ABBV** [C]: base ~283-295; trigger is a close above 295 on volume.
-- **LLY** [B/E]: reclaim ~1330, or up/inside day after a high-volume low.
 - **AMZN** [C]: close above 275 on volume.
 - **GILD:** FDA approval of anito-cel 12-22 (+4%); wait and see whether the gap holds [A].
 - **PG, MA, REGN, AMGN:** defensive leaders, pullbacks only.
