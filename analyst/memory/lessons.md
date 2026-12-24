@@ -55,6 +55,10 @@ Curated by the analyst; rewritten each weekly review. Last rewrite: Week 7, 2026
 17. **Leaders bought on pullbacks, not the laggards.** The rebound is led by AMD, PANW, PLTR, META,
     CSCO, AVGO; most are extended (RSI 70+). Pre-define pullback levels (20d) rather than chasing.
 
+18. **The brief's RSI is a simple 14-day average** (checked on AVGO 12-24: 68 to 83.5 on a flat day as
+    a big down day left the window). Before acting on an RSI trigger, check whether price moved or
+    only the window did. Write future trim rules with a price condition too.
+
 ## Sizing / discipline
 15. New trades sized at the low end of their tier (5-6%). Revisit sizing up only after more closed
     wins. Being 95% cash is a choice that must be justified by lack of setups, not inertia: the
