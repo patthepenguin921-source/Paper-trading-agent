@@ -1,68 +1,47 @@
 # Lessons learned
 
-Curated by the analyst; rewritten each weekly review. Last rewrite: Week 7, 2026-12-19 (no closed trades this week; scorecard and rules otherwise unchanged, regime and cash items updated).
+Curated by the analyst; rewritten each weekly review. Last rewrite: Week 8, 2026-12-26.
 
-## Scorecard (5 closed trades + 1 open)
-- ORCL1 short +6.77% (D), PANW long +9.54% (A), ABNB long -4.4% (A), UNH long -1.5%,
-  ORCL2 short about -1.3% on fills (entry 100.13, cover avg ~101.4; earlier notes said -2%) (D).
-  Open: AVGO long (A) +3.9%. Winners avg ~+8.2%, losers ~-2.4%: asymmetry is good, hit rate ~40-50%.
-- Playbook A (PEAD) 1-1 closed, AVGO pending. Playbook D 1-1. Samples are far too small to rank setups.
-- Week 7: equity $10,064 -> $10,124 (+0.6%) vs SPY +3.0% (705.85 -> 727.18): I lagged in a squeeze
-  week because I was 94% cash. The cost of cash is real when the tape rebounds; it was a correct
-  call only while SPY was falling. Account +1.24% over 32 sessions vs SPY -4.83%; the lead is
-  shrinking as SPY recovers. AVGO open +15.8%.
-- (Older note) Account +0.64% over 27 sessions vs SPY -8.02%. Honest attribution: roughly 95% cash through a
-  -8% index, so most of the lead is *avoiding* the drawdown, not alpha. Real trading alpha is
-  small (PANW and ORCL1 gains minus ABNB, UNH, ORCL2 losses). Don't credit cash with skill.
-- Confidence scores (ORCL1 .58, PANW .62, ORCL2 .63, AVGO .62) cluster in a narrow band and are
-  uninformative. Use the full range: a trade I'd be fine skipping should be 0.5, not 0.62.
+## Scorecard
+- Closed (5): PANW long +9.5% (A), ORCL1 short +6.8% (D), ABNB long -4.4% (A), UNH long -1.5%,
+  ORCL2 short about -1.3% (D). Winners avg ~+8.2%, losers ~-2.4%, hit rate 2/5.
+- Partial: AVGO 1/3 sold 12-24 at 399.37, +18.3% (A).
+- Open (12-24 close): AVGO +18% (A), V +3.5% (B), LLY +1.3% (B), COP +0.4% (F).
+- Too few trades to rank playbooks or calibrate confidence.
+- Account +1.61% over 36 sessions vs SPY -3.15%. Mostly from being in cash while SPY fell, not alpha.
+  The lead shrinks when SPY rallies (week 8: account +0.37% vs SPY +1.8%, about 80-95% cash).
 
-## Process rules that have held up
-1. **Grade process separately from outcome.** PANW's win came from pre-written trim rules and a
-   specific, corroborated exit; ORCL2's small loss was a correct pre-earnings time exit.
-2. **Unexplained single-day pop in a holding: research the driver; absent one dominant catalyst,
-   trim into strength per the plan.** Distinguish own-catalyst from sector beta (AVGO's +8.6% on
-   12-11 was explained by the semis/mega-cap rebound, so no trim, but also no add).
-3. **Real catalyst != entry.** Don't chase names already extended on confirmed news (AMD, NVDA
-   rebound, META RSI 80, PANW, SNOW). Two trades off the same news can both be right without both
-   being good entries.
-4. **Re-entry needs a fresh trigger, not just a stronger story.** ORCL waited 10+ sessions for a
-   failed-rally breakdown. Same for any covered/closed name now.
-5. **Single-counterparty/concentration stories** are the precise short trigger when a headline hits
-   a basket (ORCL vs NVDA/AMD/AVGO); the rest of the basket is chasing a flush.
-6. **Specific, numerical, independently corroborated critique (short-seller report plus insider
-   sales, or CDS/bonds/legal ruling together) is actionable before a price break.** A repeating
-   political/litigation headline with nothing new is not. Re-weigh magnitude and breadth each time.
-7. **Stops:** intraday breach on a peer-group-wide catalyst: act. Thin single-name breach with a
-   close-based stop: wait for the close, unless a separate pre-planned exit reason is live.
-8. **Near multi-year/round-number lows, expect value-buyer bounces** even with the thesis intact.
-   Take profit on shorts into such levels (ORCL peaked +7.6% on 12-07 then round-tripped).
-9. **Analyst notes: read target direction, not rating labels.** Ratings are sticky; clusters of
-   "kept Buy, cut target" are bearish.
-10. **Binary events:** default is to be flat or sized to survive the gap. ORCL prints 12-14 (about
-    15% implied move) and I'm flat on purpose.
+## Process rules
+1. **Grade process separately from outcome.** Pre-written trim rules and dated exits have worked
+   (PANW); a correct time exit can still lose a little (ORCL2).
+2. **Unexplained single-day pop in a holding:** research it; with no dominant catalyst, trim per plan.
+   Separate own-catalyst from sector beta.
+3. **Real catalyst != entry.** Don't chase extended names on confirmed news.
+4. **Re-entry needs a fresh trigger,** not just a stronger story.
+5. **Single-counterparty/concentration headlines** are a precise short trigger for the exposed name;
+   shorting the rest of the basket is chasing a flush.
+6. **Specific, numerical, corroborated critique** (short report + insider sales, CDS + ruling) is
+   actionable before a price break; repeated headlines with nothing new are not.
+7. **Stops:** intraday breach on a peer-wide catalyst: act. Thin single-name breach with a
+   close-based stop: wait for the close.
+8. **Near multi-year or round-number lows,** expect bounces; take short profits into them.
+9. **Analyst notes:** read target direction, not rating labels.
+10. **Binary events:** default is flat or sized to survive the gap.
 
-## Regime / macro checks (re-derive every run)
-11. Breadth, credit (HYG), and gold/bond moves are separate checks. HYG has stayed calm through the
-    whole drawdown so far; gold down + bonds up is stress, other combos are usually rotation.
-12. Regime reads can reverse intraday; thin-volume new highs/lows are unconfirmed.
-13. Check how long a macro condition has existed before calling a headline a shock (Hormuz closure
-    ~275 days; oil -5% on 12-11 had no researched driver, so energy was passed on).
-14. Current state (12-19): SPY 727, -6.6% off high, -1.7% vs 50d, -0.6% vs 200d; QQQ at its 50d;
-    SMH -3.5% vs 50d, RSI 55. The market has rebuilt much of the drawdown in a week: 12-11's V-bounce
-    was not a base, but a 2-week recovery that reclaims the 50d would be one. Watch for SPY closing
-    above its 50d (~739) as the regime flip; until then stay selective, not fully risk-off.
-17. **Leaders bought on pullbacks, not the laggards.** The rebound is led by AMD, PANW, PLTR, META,
-    CSCO, AVGO; most are extended (RSI 70+). Pre-define pullback levels (20d) rather than chasing.
+## Indicators and regime
+11. Check breadth, credit (HYG) and gold/bonds separately. Regime reads can reverse intraday.
+12. Thin-volume (holiday) highs, lows and breakouts are unconfirmed; don't buy them.
+13. Check how long a macro condition has existed before calling a headline a shock.
+14. **The brief's RSI is a simple 14-day average;** it can jump just because an old down day
+    leaves the window (AVGO 68 to 83.5). Every RSI rule also needs a price condition.
+15. Buy leaders on pullbacks, not laggards. Pre-define the price level.
 
-18. **The brief's RSI is a simple 14-day average** (checked on AVGO 12-24: 68 to 83.5 on a flat day as
-    a big down day left the window). Before acting on an RSI trigger, check whether price moved or
-    only the window did. Write future trim rules with a price condition too.
-
-## Sizing / discipline
-15. New trades sized at the low end of their tier (5-6%). Revisit sizing up only after more closed
-    wins. Being 95% cash is a choice that must be justified by lack of setups, not inertia: the
-    playbook wants 5-12 positions, and long no-trade stretches are only fine if each run adds new
-    information.
-16. A good use of cash in a correction: pre-write exact trigger levels for watchlist names so Monday
-    isn't improvisation (see positions.md watchlist).
+## Entries, sizing, cash
+16. **Write down when a setup is looser than the textbook.** V (RSI 56, R:R ~1.6 at entry) and LLY
+    (under its 50d) were both loose [B]s. Grade them as such; don't let cash pressure make more.
+17. **Set stop and target first; skip below 2:1.**
+18. New trades at 4-6% until there are more closed wins.
+19. **Cash has a cost in a rally.** "No clean entry" repeated for weeks needs a fallback: when SPY
+    holds above both 50d and 200d on normal volume with HYG firm, consider a measured SPY position
+    rather than waiting for perfect single names (untested idea).
+20. **A research item deferred 3+ runs gets done or deleted** (MU driver sat undone).
