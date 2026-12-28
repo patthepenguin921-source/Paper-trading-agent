@@ -1,12 +1,13 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-28 AM. Equity $10,162; cash $8,322 = 82%. AVGO, V, COP, LLY. No trades. Brent ~$91.)_
-_12-28: export law to take effect about Jan 1 unsigned; AVGO impact unknown. CEO sold ~$17M._
+_(Updated 2026-12-28 PM. Equity $10,167; cash $8,322 = 82%. AVGO, V, COP, LLY. No trades. Brent ~$91.)_
+_12-28: export law reported as law (effective about Jan 1); AVGO impact unknown. CEO sold ~$17M._
+_AVGO stop now 2 closes below 355 (supersedes 354 below). A 12-21 headline says AVGO agreed to guarantee OpenAI chip financing: check size._
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66. 1/3 sold 12-24 @ 399.37. Now 0.99283 sh (~3.9%), last 398.38 (+18%).
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B; Q1 AI guide $26B; $20B buyback).
-- **Stop:** 2 closes below 354 (about the 20d average, 354.6 on 12-28). Trail it up with the 20d. Code hard stop ~287.
+- **Stop:** 2 closes below 355 (about the 20d average, 354.9 on 12-28). Trail it up with the 20d. Code hard stop ~287.
 - **Trim:** RSI trim used; don't repeat on the same signal. Sell 1/2 if the company confirms a large OpenAI financing backstop AND AVGO lags SMH by >5%, or its credit visibly widens.
 - **Risks:** vendor guarantees ($43B cap on an Anthropic residual value guarantee; ~$50B exposure expected by end FY27, from search summaries, not read in filings). Export Controls Modernization Act passed both chambers (House 331-0); I found no report of a signature as of 12-26, and its effect on AVGO is unclear. News on insider sales (12-24/25) not yet checked: check size and whether planned.
 
@@ -45,4 +46,5 @@ _12-28: export law to take effect about Jan 1 unsigned; AVGO impact unknown. CEO
 - **GILD:** define a thesis on the approval gap [A] or drop it.
 - **KRE:** RSI 23, -11% in a month. Find the driver first; no knife-catching.
 - **Semis:** check export-bill signature. No dip-buy until SMH stabilizes; AMAT/LRCX [D] only on a failed bounce.
-- **Dropped:** MU driver item, ORCL [D] (no trigger), UNH/CVS (CMS comment period to 2027-01-19).
+- **ORCL [D], watch only:** consider only on a close below the 50d (~116) with a fresh trigger; need 2:1.
+- **Dropped:** MU driver item, UNH/CVS (CMS comment period to 2027-01-19).
