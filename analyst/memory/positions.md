@@ -1,18 +1,19 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-26 weekly review. Equity $10,161; cash $8,322 = 82%. AVGO, V, COP, LLY.)_
+_(Updated 2026-12-28 AM. Equity $10,162; cash $8,322 = 82%. AVGO, V, COP, LLY. No trades. Brent ~$91.)_
+_12-28: export law to take effect about Jan 1 unsigned; AVGO impact unknown. CEO sold ~$17M._
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66. 1/3 sold 12-24 @ 399.37. Now 0.99283 sh (~3.9%), last 398.38 (+18%).
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B; Q1 AI guide $26B; $20B buyback).
-- **Stop:** 2 closes below 351 (about the 20d average, 350.4 on 12-24). Trail it up with the 20d. Code hard stop ~287.
+- **Stop:** 2 closes below 354 (about the 20d average, 354.6 on 12-28). Trail it up with the 20d. Code hard stop ~287.
 - **Trim:** RSI trim used; don't repeat on the same signal. Sell 1/2 if the company confirms a large OpenAI financing backstop AND AVGO lags SMH by >5%, or its credit visibly widens.
 - **Risks:** vendor guarantees ($43B cap on an Anthropic residual value guarantee; ~$50B exposure expected by end FY27, from search summaries, not read in filings). Export Controls Modernization Act passed both chambers (House 331-0); I found no report of a signature as of 12-26, and its effect on AVGO is unclear. News on insider sales (12-24/25) not yet checked: check size and whether planned.
 
 ## V: long [B, pullback in a leader]
 - **Entry:** 2026-12-21 @ 432.18, 1.1717 sh (~5.2%), last 447.41. Confidence 0.55.
 - **Thesis:** relative strength, held the ~50d on 12-15/16 and recovered; low vol, no semis overlap.
-- **Stop:** daily close below 420 (about the 50d). Raise with the 50d. **Target:** 465.
+- **Stop:** daily close below 421 (about the 50d). Raise with the 50d. **Target:** 465.
 - **Time/earnings:** review mid-January. Fiscal Q1 print likely late January (date not confirmed); decide beforehand.
 - **Risk:** swipe-fee settlement not finally approved; UK merchant claims.
 
@@ -39,6 +40,7 @@ _(Updated 2026-12-26 weekly review. Equity $10,161; cash $8,322 = 82%. AVGO, V, 
 - **DIS** [C]: above the 134.6 trigger (136.27) but no 1.5x volume yet. Buy only on a volume-backed hold/new high; invalid under 131. Check earnings date.
 - **AMZN** [C]: 12-24 close 274.21; trigger close above 275 on volume. RSI 72, so set stop/target and require 2:1.
 - **ABBV** [C]: close above 295 on volume.
+- **COST [B]:** buy only on a retest of the 50d (~1038) that holds, giving at least 2:1 to 1118; stop close <1020. December sales report due early January (date not checked).
 - **MA / PG / REGN / AMGN:** pullbacks only (MA overlaps V).
 - **GILD:** define a thesis on the approval gap [A] or drop it.
 - **KRE:** RSI 23, -11% in a month. Find the driver first; no knife-catching.
