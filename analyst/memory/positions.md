@@ -1,20 +1,22 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-28 PM. Equity $10,167; cash $8,322 = 82%. AVGO, V, COP, LLY. No trades. Brent ~$91.)_
+_(Updated 2026-12-29 PM. Equity $10,172; cash $8,322 = 82%. AVGO, V, COP, LLY. No trades. Brent ~$88-91.)_
+_12-29: stops now AVGO 2 closes below 358, V close below 422 (supersede older levels). OpenAI guarantee exposure possibly ~$50B by end FY27 (press, unconfirmed)._
+_NEXT RUN: check SPY's 12-29 close vs 50d (~735.4) and 200d (~733.7). If above both and HYG firm, decide on ~10% SPY [F]._
 _12-28: export law reported as law (effective about Jan 1); AVGO impact unknown. CEO sold ~$17M._
 _AVGO stop now 2 closes below 355 (supersedes 354 below). A 12-21 headline says AVGO agreed to guarantee OpenAI chip financing: check size._
 
 ## AVGO: long [A, PEAD]
 - **Entry:** 2026-12-10 @ 337.66. 1/3 sold 12-24 @ 399.37. Now 0.99283 sh (~3.9%), last 398.38 (+18%).
 - **Thesis:** FQ4 beat and raise (AI semis revenue $22.3B; Q1 AI guide $26B; $20B buyback).
-- **Stop:** 2 closes below 355 (about the 20d average, 354.9 on 12-28). Trail it up with the 20d. Code hard stop ~287.
+- **Stop:** 2 closes below 358 (about the 20d average, ~358.8 on 12-29). Trail it up with the 20d. Code hard stop ~287.
 - **Trim:** RSI trim used; don't repeat on the same signal. Sell 1/2 if the company confirms a large OpenAI financing backstop AND AVGO lags SMH by >5%, or its credit visibly widens.
 - **Risks:** vendor guarantees ($43B cap on an Anthropic residual value guarantee; ~$50B exposure expected by end FY27, from search summaries, not read in filings). Export Controls Modernization Act passed both chambers (House 331-0); I found no report of a signature as of 12-26, and its effect on AVGO is unclear. News on insider sales (12-24/25) not yet checked: check size and whether planned.
 
 ## V: long [B, pullback in a leader]
 - **Entry:** 2026-12-21 @ 432.18, 1.1717 sh (~5.2%), last 447.41. Confidence 0.55.
 - **Thesis:** relative strength, held the ~50d on 12-15/16 and recovered; low vol, no semis overlap.
-- **Stop:** daily close below 421 (about the 50d). Raise with the 50d. **Target:** 465.
+- **Stop:** daily close below 422 (about the 50d). Raise with the 50d. **Target:** 465.
 - **Time/earnings:** review mid-January. Fiscal Q1 print likely late January (date not confirmed); decide beforehand.
 - **Risk:** swipe-fee settlement not finally approved; UK merchant claims.
 
