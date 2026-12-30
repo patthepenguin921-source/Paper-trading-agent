@@ -1,9 +1,10 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-30 AM. Equity $10,168. AVGO, V, COP, LLY + SPY buy proposed (8%); confirm the fill next run. About 26% long after it.)_
+_(Updated 2026-12-30 PM. Equity $10,146. SPY, V, LLY, COP, AVGO; about 26% long. No trades this run.)_
 
 ## SPY: long [F, regime fallback]
-- **Entry:** 2026-12-30 AM, 8% of equity, ~736. Confidence 0.53.
+- **Entry:** 2026-12-30, 1.1054 sh (~7.9%) @ 736.12. Confidence 0.53.
+- **Status 12-30 14:45:** 727.98, below the 50d (~734.6). Check the confirmed close; if below, it is close #1 of 2.
 - **Thesis:** closes on 12-28 (738.58) and 12-29 (736.27) above the 50d (~735) and 200d (~734), HYG firm. Reduces cash drag. Not a single-name edge; breadth is weak.
 - **Stop:** 2 consecutive daily closes below the 50d. **Reference target:** ~779 (52-week high).
 - Don't add while IWM is below both averages and QQQ below its 200d.
