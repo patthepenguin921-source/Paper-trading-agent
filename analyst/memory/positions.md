@@ -1,10 +1,12 @@
 # Open positions: theses and exit plans
 
-_(Updated 2026-12-30 PM. Equity $10,146. SPY, V, LLY, COP, AVGO; about 26% long. No trades this run.)_
+_(Updated 2026-12-31 AM. Equity $10,137. SPY, V, LLY, COP, AVGO; about 26% long. No trades this run.)_
+
+**NEXT RUN (1-04): check SPY's 12-31 close against the 50d (~733.5). If below, sell SPY (second close).**
 
 ## SPY: long [F, regime fallback]
 - **Entry:** 2026-12-30, 1.1054 sh (~7.9%) @ 736.12. Confidence 0.53.
-- **Status 12-30 14:45:** 727.98, below the 50d (~734.6). Check the confirmed close; if below, it is close #1 of 2.
+- **Status 12-31 10:00:** 12-30 close 729.61 was below the 50d: close #1 of 2. Now ~727.
 - **Thesis:** closes on 12-28 (738.58) and 12-29 (736.27) above the 50d (~735) and 200d (~734), HYG firm. Reduces cash drag. Not a single-name edge; breadth is weak.
 - **Stop:** 2 consecutive daily closes below the 50d. **Reference target:** ~779 (52-week high).
 - Don't add while IWM is below both averages and QQQ below its 200d.
@@ -39,6 +41,7 @@ _(Updated 2026-12-30 PM. Equity $10,146. SPY, V, LLY, COP, AVGO; about 26% long.
 - **Time/earnings:** review mid-January; early-February print (date not confirmed).
 
 ## Watchlist (not pre-approved; needs volume, not holiday prints)
+- **FCX [F]:** gapped +13% on 12-31 (reported 15% refined copper tariff). Consider a 3-4% starter only if it holds above ~55 for 2-3 normal-volume sessions and offers 2:1; verify tariff terms first. Drop if the gap fills.
 - **DIS** [C]: above the 134.6 trigger but no 1.5x volume. Buy only on a volume-backed new high; invalid under 131. Check earnings date.
 - **AMZN** [C]: trigger is a close above 275 on volume. RSI 71; require 2:1.
 - **ABBV** [C]: close above 295 on volume.
