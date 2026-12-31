@@ -41,7 +41,7 @@ Curated by the analyst; rewritten each weekly review. Last rewrite: Week 8, 2026
     (under its 50d) were both loose [B]s. Grade them as such; don't let cash pressure make more.
 17. **Set stop and target first; skip below 2:1.**
 18. New trades at 4-6% until there are more closed wins.
-19. **Cash has a cost in a rally.** "No clean entry" repeated for weeks needs a fallback: when SPY
-    holds above both 50d and 200d on normal volume with HYG firm, consider a measured SPY position
-    rather than waiting for perfect single names (untested idea).
+19. **Cash has a cost in a rally,** but the SPY fallback needs a cushion. First test (12-30 to 12-31,
+    about -2%): bought barely above the 50d/200d, in holiday volume with weak breadth, and it broke
+    at once. Use it only with normal volume, at least ~1% above the 50d and breadth not weak.
 20. **A research item deferred 3+ runs gets done or deleted** (MU driver sat undone).
